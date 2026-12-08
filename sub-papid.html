@@ -150,10 +150,6 @@
 
       <!-- [하단 유틸리티 영역 - 의사면허/바이어 인증 · 언어 전환 · B2B 문의] -->
       <div class="site-drawer__footer">
-        <span class="drawer-auth-badge" id="auth-status-badge" hidden>Verified Partner</span>
-        <button type="button" class="drawer-auth-btn" data-modal-open="auth-modal" data-drawer-close>
-          Doctor License / Buyer Verification
-        </button>
         <div class="drawer-util-row">
           <button type="button" class="drawer-util-btn" data-drawer-lang-toggle>
             <span data-i18n-en="Switch to KOR" data-i18n-ko="영문(ENG) 전환">Switch to KOR</span>
@@ -173,11 +169,11 @@
           <h1 class="sub-hero__title" id="sub-hero-title">PIAMO<br />PAPID</h1>
           <p class="sub-hero__subtitle">SERRATO</p>
           <div class="sub-hero__downloads">
-            <button type="button" class="sub-dl-btn" data-modal-open="auth-modal">
+            <button type="button" class="sub-dl-btn" data-toast-pending="true">
               <span id="sub-dl-catalog">Catalog Download</span>
               <span aria-hidden="true">&#8595;</span>
             </button>
-            <button type="button" class="sub-dl-btn" data-modal-open="auth-modal">
+            <button type="button" class="sub-dl-btn" data-toast-pending="true">
               <span id="sub-dl-ppt">PPT Download</span>
               <span aria-hidden="true">&#8595;</span>
             </button>
@@ -281,10 +277,6 @@
       <div class="container">
         <div class="sub-ba-banner">
           <img src="./assets/images/sub-ba-banner.png" alt="Before & After - Login is required to view the Before & After of PIAMO LIFTING" class="sub-ba-banner__img" loading="lazy" />
-          <button type="button" class="sub-ba-login-overlay" data-modal-open="auth-modal" aria-label="Login to view Before and After">
-            <span>Login</span>
-            <span aria-hidden="true">&#8594;</span>
-          </button>
         </div>
       </div>
     </section>
@@ -343,39 +335,6 @@
     </div>
   </footer>
   <!-- END: [푸터 영역] -->
-
-  <!-- [의사면허 및 바이어 인증 모달 영역] -->
-  <div class="modal-backdrop" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <div>
-          <h2 class="modal-title" id="auth-modal-title">Doctor License &amp; Buyer Verification</h2>
-          <p class="modal-subtitle">Verify your medical license or B2B buyer credentials to access clinical materials.</p>
-        </div>
-        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
-      </div>
-      <div class="modal-tabs" role="tablist" aria-label="Verification Type">
-        <button type="button" class="modal-tab is-active" role="tab" aria-selected="true" data-auth-tab="doctor">Doctor License</button>
-        <button type="button" class="modal-tab" role="tab" aria-selected="false" data-auth-tab="buyer">Global Buyer</button>
-      </div>
-      <form id="doctor-auth-form" class="modal-form" method="post" action="" data-api-endpoint="./api/auth/verify-doctor" data-auth-panel="doctor" novalidate>
-        <div class="field-group"><label for="doc-license" class="field-label">Medical License No. *</label><input type="text" id="doc-license" name="license_number" class="field-input" placeholder="5~6 digits" required /></div>
-        <div class="field-group"><label for="doc-name" class="field-label">Full Name *</label><input type="text" id="doc-name" name="doctor_name" class="field-input" placeholder="Doctor Name" required /></div>
-        <div class="field-group"><label for="doc-hospital" class="field-label">Clinic / Hospital *</label><input type="text" id="doc-hospital" name="hospital_name" class="field-input" placeholder="Clinic Name" required /></div>
-        <div class="field-group"><label for="doc-file" class="field-label">License Copy (Optional)</label><input type="file" id="doc-file" name="license_file" class="field-input" accept=".jpg,.jpeg,.png,.pdf" /></div>
-        <button type="submit" class="modal-submit-btn">Verify Doctor License</button>
-        <div class="form-feedback" data-auth-feedback="doctor" role="status" aria-live="polite" hidden></div>
-      </form>
-      <form id="buyer-auth-form" class="modal-form" method="post" action="" data-api-endpoint="./api/auth/verify-buyer" data-auth-panel="buyer" hidden novalidate>
-        <div class="field-group"><label for="buyer-company" class="field-label">Company Name *</label><input type="text" id="buyer-company" name="company_name" class="field-input" placeholder="Company Name" required /></div>
-        <div class="field-group"><label for="buyer-reg" class="field-label">Business Registration No. *</label><input type="text" id="buyer-reg" name="business_reg_no" class="field-input" placeholder="Registration Number" required /></div>
-        <div class="field-group"><label for="buyer-email" class="field-label">Corporate E-mail *</label><input type="email" id="buyer-email" name="buyer_email" class="field-input" placeholder="partner@company.com" required /></div>
-        <div class="field-group"><label for="buyer-file" class="field-label">Business Certificate (Optional)</label><input type="file" id="buyer-file" name="cert_file" class="field-input" accept=".jpg,.jpeg,.png,.pdf" /></div>
-        <button type="submit" class="modal-submit-btn">Verify B2B Buyer</button>
-        <div class="form-feedback" data-auth-feedback="buyer" role="status" aria-live="polite" hidden></div>
-      </form>
-    </div>
-  </div>
 
   <!-- [스크립트 상대경로 로드 영역] -->
   <script src="./js/main.js" defer></script>
