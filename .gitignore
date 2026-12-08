@@ -1,0 +1,10 @@
+# 3차 보고용 임시 시안 .gitignore (12/09 수 오전 보고)
+*.fig
+*.psd
+*.ai
+*.zip
+*.mp4
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
