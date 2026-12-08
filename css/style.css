@@ -2259,7 +2259,7 @@ body.is-locked {
 
 
 /* ==========================================================================
-   3차 보고용 정돈: 과도한 연출(스크롤 리빌 숨김·다중 회전) 절제 + 미오픈 토스트 UI
+   3차 보고용 정돈: 메뉴 버튼/드로어 애니메이션 비적용 · 스크롤 리빌 절제 · 토스트 UI
    ========================================================================== */
 
 .scroll-reveal:not(.is-reveal-done),
@@ -2269,8 +2269,51 @@ body.is-locked {
   transition: none !important;
 }
 
+/* 메뉴창 및 햄버거/X 버튼 애니메이션 비적용 */
+.menu-trigger,
+.menu-trigger.is-spin,
+.menu-trigger__bar,
+.menu-trigger:not(.is-active):hover .menu-trigger__bar,
+.menu-trigger.is-active .menu-trigger__bar,
+.drawer-acc-item,
+.site-drawer.is-open .drawer-acc-item,
+.drawer-acc-trigger,
+.drawer-acc-trigger > span:first-child,
+.drawer-acc-icon::before,
+.drawer-acc-icon::after {
+  transition: none !important;
+  transition-delay: 0s !important;
+}
+
+.menu-trigger,
 .menu-trigger.is-spin {
   rotate: 0deg !important;
+}
+
+.menu-trigger:not(.is-active):hover .menu-trigger__bar--top,
+.menu-trigger:not(.is-active):focus-visible .menu-trigger__bar--top {
+  translate: -50% calc(-50% - 7px) !important;
+}
+
+.menu-trigger:not(.is-active):hover .menu-trigger__bar--mid,
+.menu-trigger:not(.is-active):focus-visible .menu-trigger__bar--mid {
+  width: 18px !important;
+  translate: calc(-50% + 5px) -50% !important;
+}
+
+.menu-trigger:not(.is-active):hover .menu-trigger__bar--bot,
+.menu-trigger:not(.is-active):focus-visible .menu-trigger__bar--bot {
+  translate: -50% calc(-50% + 7px) !important;
+}
+
+.drawer-acc-item {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.drawer-acc-trigger:hover > span:first-child,
+.drawer-acc-item.is-open .drawer-acc-trigger > span:first-child {
+  transform: none !important;
 }
 
 .piamo-toast {

@@ -1102,27 +1102,15 @@
       clearDrawerTimers();
       isDrawerWantedOpen = false;
 
-      // Reverse Phase 1 (0ms): Red X dissolves to black & spins 360deg back while drawer dissolves away
-      openBtn.classList.remove("is-x-red", "is-spin");
+      openBtn.classList.remove("is-x-red", "is-spin", "is-active");
+      openBtn.setAttribute("aria-expanded", "false");
+      openBtn.setAttribute("aria-label", "Open navigation menu");
       drawer.classList.remove("is-open");
       drawer.setAttribute("aria-hidden", "true");
-
-      // Reverse Phase 2 (820ms): After 360deg spin finishes, black X unwinds -> 2 black lines -> middle line appears
-      closeMorphTimer = window.setTimeout(() => {
-        if (isDrawerWantedOpen) return;
-        openBtn.classList.remove("is-active");
-        openBtn.setAttribute("aria-expanded", "false");
-        openBtn.setAttribute("aria-label", "Open navigation menu");
-      }, 820);
-
-      // Reverse Phase 3 (1050ms): Release header transparency & scroll lock cleanly after drawer dissolve finishes
-      unlockTimer = window.setTimeout(() => {
-        if (isDrawerWantedOpen) return;
-        if (header) header.classList.remove("is-drawer-open");
-        document.documentElement.classList.remove("is-locked");
-        document.body.classList.remove("is-locked");
-        document.documentElement.style.removeProperty("--scrollbar-comp");
-      }, 1050);
+      if (header) header.classList.remove("is-drawer-open");
+      document.documentElement.classList.remove("is-locked");
+      document.body.classList.remove("is-locked");
+      document.documentElement.style.removeProperty("--scrollbar-comp");
     };
 
     const toggleDrawer = () => {
