@@ -1101,7 +1101,6 @@
     const closeDrawer = () => {
       clearDrawerTimers();
       isDrawerWantedOpen = false;
-
       openBtn.classList.remove("is-x-red", "is-spin", "is-active");
       openBtn.setAttribute("aria-expanded", "false");
       openBtn.setAttribute("aria-label", "Open navigation menu");
