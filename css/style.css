@@ -979,36 +979,8 @@ body.is-locked {
   object-fit: contain;
 }
 
-.product-card__btn {
-  position: absolute;
-  left: 5.8%;
-  bottom: 9.8%;
-  width: 27%;
-  height: 14.4%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 999px;
-  background-color: var(--color-red-dark);
-  border: 1.5px solid var(--color-red-dark);
-  color: #ffffff;
-  font-size: clamp(11px, 1vw, 13.5px);
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  line-height: 1;
-  transition: background-color var(--transition), color var(--transition), border-color var(--transition), box-shadow var(--transition);
-}
-
-.product-card__btn:hover,
-.product-card__btn:focus-visible {
-  background-color: #ffffff;
-  color: var(--color-red);
-  border-color: var(--color-red);
-  box-shadow: 0 4px 12px rgba(215, 12, 24, 0.18);
-}
-
 /* ==========================================================================
-   Spot of PIAMOLIFTING (Left full-bleed anatomical visual + Right copy)
+   Spot of PIAMO LIFTING (Left full-bleed anatomical visual + Right copy)
    ========================================================================== */
 
 .spot-section {
@@ -1416,14 +1388,19 @@ body.is-locked {
 }
 
 .type-btn {
-  height: 40px;
-  padding: 0 20px;
+  min-height: 40px;
+  padding: 8px 18px;
   border-radius: 6px;
   border: 1px solid #b5bac2;
   background-color: #ffffff;
   font-size: 14px;
   font-weight: 500;
+  line-height: 1.25;
   color: var(--color-text-body);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
   transition: all var(--transition);
 }
 

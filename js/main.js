@@ -1647,7 +1647,7 @@
     ];
 
     const staggerGroups = [
-      { selector: ".product-grid > .product-card", step: 75, wrap: 5 },
+      { selector: ".product-grid > .product-card", step: 75, wrap: 3 },
       { selector: ".awards-cards > .award-card", step: 85, wrap: 3 },
       { selector: ".cert-row--top > *", step: 75, wrap: 4 },
       { selector: ".cert-row--bottom > *", step: 75, wrap: 4 },
