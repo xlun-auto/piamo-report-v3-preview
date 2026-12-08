@@ -5,43 +5,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-  <!-- START: [메타태그 및 Admin SEO 연동 영역] -->
-  <title data-seo-field="title">SINBITA CX 4.4 / TX 4.4 | PIAMO LIFTING Co.,Ltd. (3차 보고용)</title>
-  <meta name="robots" content="noindex, nofollow" />
-  <meta name="description" data-seo-field="description" content="SINBITA CX 4.4 / TX 4.4 대표 제품 상세 페이지 (3차 보고용 반응형 시안)" />
+  <!-- [메타태그 및 Admin SEO 연동 영역] -->
+  <title data-seo-field="title">SINBITA CX 4.4 / TX 4.4 | PIAMO LIFTING Co.,Ltd.</title>
+  <meta name="description" data-seo-field="description" content="Developed through 45 years of accumulated clinical research, SINBITA combines HYBRID EX, TOMO MX, and CONTRA FX handpieces." />
+  <meta name="keywords" data-seo-field="keywords" content="SINBITA CX 4.4 / TX 4.4, PIAMO LIFTING, RF Lifting, Medical Device" />
+  <meta name="robots" data-seo-field="robots" content="noindex, nofollow" />
+
+  <!-- [OG 태그 영역 - Admin SEO 연동] -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PIAMO LIFTING Co.,Ltd." />
   <meta property="og:title" data-seo-field="og_title" content="SINBITA CX 4.4 / TX 4.4 | PIAMO LIFTING Co.,Ltd." />
+  <meta property="og:description" data-seo-field="og_description" content="Developed through 45 years of accumulated clinical research, SINBITA combines HYBRID EX, TOMO MX, and CONTRA FX handpieces." />
   <meta property="og:image" data-seo-field="og_image" content="./assets/images/sub/sub-sinbita-hero.png" />
-  <!-- END: [메타태그 및 Admin SEO 연동 영역] -->
 
-  <!-- START: [웹폰트 로드 영역 - Plus Jakarta Sans + Pretendard] -->
+  <!-- [웹폰트 로드 영역 - Plus Jakarta Sans (영문/숫자) + Pretendard (한글)] -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <!-- END: [웹폰트 로드 영역 - Plus Jakarta Sans + Pretendard] -->
 
-  <!-- START: [스타일시트 상대경로 로드 영역] -->
+  <!-- [스타일시트 상대경로 로드 영역] -->
+  <link rel="stylesheet" href="./css/reset.css" />
   <link rel="stylesheet" href="./css/style.css" />
-  <!-- END: [스타일시트 상대경로 로드 영역] -->
+  <link rel="stylesheet" href="./css/sub.css" />
 </head>
 <body data-page-slug="sub-sinbita">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- [헤더 영역] -->
   <!-- START: [헤더 영역] -->
   <header class="site-header" id="site-header" data-component="header">
     <div class="container header-inner">
-      <a href="./index.html" class="brand-logo" aria-label="PIAMO LIFTING Co.,Ltd. Main Home">
-        <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING CO.,LTD." class="brand-logo__img" />
+      <a href="./index.html" class="brand-logo" aria-label="PIAMO LIFTING Co.,Ltd. Home">
+        <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING CO.,LTD." class="brand-logo__img" width="368" height="24" />
       </a>
       <div class="header-controls">
-        <a href="./index.html" class="header-back-link">&larr; Main</a>
-        <button type="button" class="lang-pill" id="lang-btn" aria-label="Language indicator">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <button type="button" class="lang-pill" id="lang-toggle-btn" data-lang="en" aria-label="Toggle language">
+          <svg class="lang-pill__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8" />
             <ellipse cx="12" cy="12" rx="4.2" ry="9.5" stroke="currentColor" stroke-width="1.6" />
             <line x1="2.5" y1="12" x2="21.5" y2="12" stroke="currentColor" stroke-width="1.6" />
           </svg>
-          <span>ENG</span>
+          <span id="lang-toggle-label">ENG</span>
         </button>
         <button type="button" class="menu-trigger" id="menu-open-btn" aria-label="Open navigation menu" aria-controls="site-drawer" aria-expanded="false">
           <span class="menu-trigger__bar menu-trigger__bar--top"></span>
@@ -53,7 +58,7 @@
   </header>
   <!-- END: [헤더 영역] -->
 
-  <!-- START: [우측 슬라이드 내비게이션 드로어 영역] -->
+  <!-- [우측 슬라이드 아코디언 내비게이션 드로어 영역] -->
   <div class="site-drawer" id="site-drawer" aria-hidden="true">
     <div class="site-drawer__dim" data-drawer-close></div>
     <aside class="site-drawer__panel" role="dialog" aria-modal="true" aria-label="Site Navigation">
@@ -61,77 +66,81 @@
         <a href="./index.html" aria-label="PIAMO LIFTING Home">
           <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING" class="site-drawer__logo" />
         </a>
-        <button type="button" class="site-drawer__close" data-drawer-close aria-label="Close menu">&times;</button>
       </div>
 
       <nav class="site-drawer__nav" aria-label="Main Menu">
         <ul class="drawer-acc-list">
+          <!-- 1depth: Product -->
           <li class="drawer-acc-item is-open" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="true" data-acc-trigger>
-              <span>PRODUCT</span>
+              <span data-i18n-en="PRODUCT" data-i18n-ko="제품 라인업">PRODUCT</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list drawer-sub-list--cols">
-                  <li><a href="./sub-sinbita.html" class="drawer-sub-link is-current" aria-current="page">SINBITA CX 4.4</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO NOBILITY</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO NOBILITY S</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO PAPID</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO VIOLA</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO BELLAVI Y</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO V</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO LOOKFACE</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO PICA</a></li>
+                  <li><a href="./sub-sinbita.html" class="drawer-sub-link" aria-current="page">SINBITA CX 4.4</a></li>
+                  <li><a href="./sub-nobility.html" class="drawer-sub-link">PIAMO NOBILITY</a></li>
+                  <li><a href="./sub-nobility-s.html" class="drawer-sub-link">PIAMO NOBILITY S</a></li>
+                  <li><a href="./sub-papid.html" class="drawer-sub-link">PIAMO PAPID</a></li>
+                  <li><a href="./sub-viola.html" class="drawer-sub-link">PIAMO VIOLA</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO BELLAVI Y</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO V</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO LOOKFACE</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO FORTE</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO PICA</a></li>
                 </ul>
               </div>
             </div>
           </li>
 
+          <!-- 1depth: Technology -->
           <li class="drawer-acc-item" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="false" data-acc-trigger>
-              <span>TECHNOLOGY</span>
+              <span data-i18n-en="TECHNOLOGY" data-i18n-ko="핵심 기술">TECHNOLOGY</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list">
-                  <li><a href="./index.html#spot" class="drawer-sub-link">Spot of PIAMO LIFTING</a></li>
-                  <li><a href="./index.html#technology" class="drawer-sub-link">Technology of PIAMO LIFTING</a></li>
-                  <li><a href="./index.html#patent" class="drawer-sub-link">Certificate of Patent</a></li>
+                  <li><a href="./index.html#spot" class="drawer-sub-link" data-i18n-en="Spot of PIAMO LIFTING" data-i18n-ko="피아모 리프팅 시술 부위">Spot of PIAMO LIFTING</a></li>
+                  <li><a href="./index.html#technology" class="drawer-sub-link" data-i18n-en="Technology of PIAMO LIFTING" data-i18n-ko="피아모 리프팅 핵심 기술">Technology of PIAMO LIFTING</a></li>
+                  <li><a href="./index.html#patent" class="drawer-sub-link" data-i18n-en="Certificate of Patent" data-i18n-ko="특허 인증서 (120+)">Certificate of Patent</a></li>
                 </ul>
               </div>
             </div>
           </li>
 
+          <!-- 1depth: Company -->
           <li class="drawer-acc-item" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="false" data-acc-trigger>
-              <span>COMPANY</span>
+              <span data-i18n-en="COMPANY" data-i18n-ko="기업 소개">COMPANY</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list">
-                  <li><a href="./index.html#ceo-history" class="drawer-sub-link">CEO's History</a></li>
-                  <li><a href="./index.html#awards" class="drawer-sub-link">Awards &amp; Achievements</a></li>
-                  <li><a href="./index.html#company-tabs" class="drawer-sub-link">Greeting &amp; IR</a></li>
-                  <li><a href="./index.html#certificate" class="drawer-sub-link">Certificate</a></li>
+                  <li><a href="./index.html#ceo-history" class="drawer-sub-link" data-i18n-en="CEO's History" data-i18n-ko="CEO 연혁">CEO's History</a></li>
+                  <li><a href="./index.html#awards" class="drawer-sub-link" data-i18n-en="Awards &amp; Achievements" data-i18n-ko="수상 및 표창">Awards &amp; Achievements</a></li>
+                  <li><a href="./index.html#company-tabs" class="drawer-sub-link" data-i18n-en="Greeting &amp; IR" data-i18n-ko="인사말 및 IR">Greeting &amp; IR</a></li>
+                  <li><a href="./index.html#certificate" class="drawer-sub-link" data-i18n-en="Certificate" data-i18n-ko="의료기기 인증서">Certificate</a></li>
                 </ul>
               </div>
             </div>
           </li>
 
+          <!-- 1depth: B2B Support -->
           <li class="drawer-acc-item" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="false" data-acc-trigger>
-              <span>B2B SUPPORT</span>
+              <span data-i18n-en="B2B SUPPORT" data-i18n-ko="B2B 고객지원">B2B SUPPORT</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list">
-                  <li><a href="./index.html#contact" class="drawer-sub-link">Contact Us / Demo Request</a></li>
-                  <li><a href="./index.html#company-tabs" class="drawer-sub-link">Exhibition &amp; Conference</a></li>
+                  <li><a href="./index.html#contact" class="drawer-sub-link" data-i18n-en="Contact Us / Demo Request" data-i18n-ko="도입 · 데모 문의">Contact Us / Demo Request</a></li>
+                  <li><a href="./index.html#company-tabs" class="drawer-sub-link" data-i18n-en="Exhibition &amp; Conference" data-i18n-ko="전시회 &amp; 학회">Exhibition &amp; Conference</a></li>
                 </ul>
               </div>
             </div>
@@ -139,144 +148,197 @@
         </ul>
       </nav>
 
+      <!-- [하단 유틸리티 영역 - 의사면허/바이어 인증 · 언어 전환 · B2B 문의] -->
       <div class="site-drawer__footer">
-        <a href="./index.html" class="drawer-cta-btn">&larr; Back to Main Page</a>
+        <span class="drawer-auth-badge" id="auth-status-badge" hidden>Verified Partner</span>
+        <button type="button" class="drawer-auth-btn" data-modal-open="auth-modal" data-drawer-close>
+          Doctor License / Buyer Verification
+        </button>
+        <div class="drawer-util-row">
+          <button type="button" class="drawer-util-btn" data-drawer-lang-toggle>
+            <span data-i18n-en="Switch to KOR" data-i18n-ko="영문(ENG) 전환">Switch to KOR</span>
+          </button>
+          <a href="./index.html#contact" class="drawer-util-btn" data-i18n-en="B2B Inquiry" data-i18n-ko="B2B 문의">B2B Inquiry</a>
+        </div>
       </div>
     </aside>
   </div>
-  <!-- END: [우측 슬라이드 내비게이션 드로어 영역] -->
 
-  <!-- START: [서브페이지 우측 챕터 퀵 내비게이션 영역] -->
-  <nav class="sub-quick-nav" aria-label="SINBITA Section Chapters">
-    <a href="#top" class="sub-quick-nav__item is-active">HYBRID EX</a>
-    <a href="#sec-cartridge" class="sub-quick-nav__item">CARTRIDGE</a>
-    <a href="#sec-mechanism" class="sub-quick-nav__item">MECHANISM</a>
-    <a href="#before-after" class="sub-quick-nav__item">B &amp; A</a>
+  <!-- [우측 고정 타겟 챕터 네비게이션 - 스크롤 추적] -->
+  <nav class="sub-quick-nav" aria-label="Page Section Chapters">
+      <a href="#top" class="sub-quick-nav__item is-active">TOP</a>
+      <a href="#sec-cartridge" class="sub-quick-nav__item">CARTRIDGE</a>
+      <a href="#sec-hybrid-ex" class="sub-quick-nav__item">HYBRID EX</a>
+      <a href="#before-after" class="sub-quick-nav__item">B&A</a>
   </nav>
-  <!-- END: [서브페이지 우측 챕터 퀵 내비게이션 영역] -->
 
+  <!-- START: [메인 본문 영역] -->
   <main id="main-content">
-    <!-- START: [서브페이지 히어로 영역 - SINBITA CX 4.4 / TX 4.4] -->
+    <!-- [서브페이지 제품 히어로 영역 - Figma 1:1 풀높이 제품 비주얼] -->
     <section class="sub-hero" id="top" aria-labelledby="sub-hero-title">
       <div class="container sub-hero__grid">
         <div class="sub-hero__content">
-          <span class="featured-badge">FLAGSHIP SYSTEM</span>
           <h1 class="sub-hero__title" id="sub-hero-title">SINBITA<br />CX 4.4 / TX 4.4</h1>
-          <p class="sub-hero__subtitle">HYBRID EX &middot; TOMO MX &middot; CONTRA FX</p>
-          <div class="sub-hero__actions">
-            <button type="button" class="sub-dl-btn" data-toast-pending="true">Catalog Download &darr;</button>
-            <button type="button" class="sub-dl-btn" data-toast-pending="true">PPT Download &darr;</button>
-            <a href="./index.html#product" class="sub-back-btn">&larr; Back to Main</a>
+          <p class="sub-hero__subtitle">HYBRID EX · TOMO MX · CONTRA FX</p>
+          <div class="sub-hero__downloads">
+            <button type="button" class="sub-dl-btn" data-modal-open="auth-modal">
+              <span id="sub-dl-catalog">Catalog Download</span>
+              <span aria-hidden="true">&#8595;</span>
+            </button>
+            <button type="button" class="sub-dl-btn" data-modal-open="auth-modal">
+              <span id="sub-dl-ppt">PPT Download</span>
+              <span aria-hidden="true">&#8595;</span>
+            </button>
           </div>
         </div>
         <div class="sub-hero__visual">
-          <img src="./assets/images/sub/sub-sinbita-hero.png" alt="SINBITA CX 4.4 / TX 4.4 Medical Device" class="sub-hero__img" />
+          <img src="./assets/images/sub/sub-sinbita-hero.png" alt="SINBITA CX 4.4 / TX 4.4" class="sub-hero__img" />
         </div>
       </div>
     </section>
-    <!-- END: [서브페이지 히어로 영역 - SINBITA CX 4.4 / TX 4.4] -->
 
-    <!-- START: [HYBRID EX 및 적용 부위 영역] -->
-    <section class="mod-section" id="sec-hybrid">
+
+    <!-- [모듈 A: SINBITA HYBRID EX 전체 상세 구성] -->
+    <section class="mod-section" id="sec-hybrid-ex">
       <div class="container">
-        <p class="mod-center-intro">
-          SINBITA is a proprietary RF lifting and body contouring system developed by PIAMO LIFTING,
-          integrating over 45 years of clinical engineering heritage with patented mechanical-RF
-          energy delivery.
-        </p>
-
+        <p class="mod-center-intro" data-i18n-en="SINBITA technology has been developed through studying and being well-acquainted with clinical experience accumulated by many researchers over about 45 years.&lt;br /&gt;We have made the more advanced SINBITA with our patents and technology." data-i18n-ko="신비타(SINBITA) 기술은 약 45년간 수많은 연구진이 축적해 온 임상 경험을 연구하고 발전시켜 완성되었습니다.&lt;br /&gt;피아모 리프팅의 특허와 독자 기술력으로 한 단계 진보한 SINBITA를 구현했습니다.">SINBITA technology has been developed through studying and being well-acquainted with clinical experience accumulated by many researchers over about 45 years.<br />We have made the more advanced SINBITA with our patents and technology.</p>
         <div class="mod-split">
           <div class="mod-visual">
-            <img src="./assets/images/sub/mod-sinbita-handpiece.png" alt="SINBITA HYBRID EX Handpiece" loading="lazy" />
+            <img src="./assets/images/sub/mod-sinbita-handpiece.png" alt="HYBRID EX Handpiece" loading="lazy" />
           </div>
           <div class="mod-text">
-            <h2 class="mod-title">HYBRID EX <span class="text-red">Handpiece</span></h2>
-            <p class="body-text">
-              Designed for volumetric tissue shaping with synchronized rhythmic striking, mechanical
-              compression, and precision RF thermal delivery across targeted treatment zones.
-            </p>
-            <div class="mod-patent">
-              <img src="./assets/images/sub/mod-patent-seal.png" alt="PIAMO Patented Technology Seal" loading="lazy" />
-              <span>Patented Core Technology</span>
+            <h2 class="mod-title" data-i18n-en="The HYBRID EX Handpiece is designed to be safe during procedures, minimize side effects, and achieve its intended purpose in any situation without errors." data-i18n-ko="HYBRID EX 핸드피스는 시술 중 안전성을 확보하고 부작용을 최소화하며, 어떤 상황에서도 오류 없이 본연의 시술 목적을 달성하도록 설계되었습니다.">The HYBRID EX Handpiece is designed to be safe during procedures, minimize side effects, and achieve its intended purpose in any situation without errors.</h2>
+            
+          <div class="mod-patent">
+            <img src="./assets/images/sub/mod-patent-seal.png" alt="Patent Registration" loading="lazy" />
+            <span class="mod-patent__label" data-i18n-en="Patent Registration" data-i18n-ko="특허 등록">Patent Registration</span>
+          </div>
+            <div class="mod-visual" style="margin-top: 12px;">
+              <img src="./assets/images/sub/mod-sinbita-skin-3d.png" alt="HYBRID EX 3D Skin Compression" loading="lazy" />
             </div>
           </div>
         </div>
-
-        <div class="mod-full-visual" style="margin-top: 56px;">
-          <img src="./assets/images/sub/mod-sinbita-areas.png" alt="SINBITA Treatment Areas" loading="lazy" />
-        </div>
       </div>
     </section>
-    <!-- END: [HYBRID EX 및 적용 부위 영역] -->
 
-    <!-- START: [전용 카트리지 영역] -->
     <section class="mod-section mod-section--gray" id="sec-cartridge">
       <div class="container">
         <div class="sec-head sec-head--center">
-          <h2 class="sec-title">Dedicated <span class="text-red">Cartridges</span></h2>
+          <h2 class="sec-title" data-i18n-en="Cartridge" data-i18n-ko="전용 카트리지 &amp;amp; 핸드피스">Cartridge</h2>
           <span class="red-divider red-divider--center" aria-hidden="true"></span>
         </div>
         <div class="mod-full-visual">
-          <img src="./assets/images/sub/mod-sinbita-cartridges.png" alt="SINBITA Dedicated Cartridges" loading="lazy" />
+          <img src="./assets/images/sub/mod-sinbita-cartridges.png" alt="HYBRID EX-L, HYBRID EX-S, TOMO MX, CONTRA FX Cartridges" loading="lazy" />
         </div>
       </div>
     </section>
-    <!-- END: [전용 카트리지 영역] -->
 
-    <!-- START: [시술 원리 및 열 제어 메커니즘 영역] -->
-    <section class="mod-section" id="sec-mechanism">
+    <section class="mod-section">
       <div class="container">
-        <div class="sec-head sec-head--center">
-          <h2 class="sec-title">Exclusively <span class="text-red">SINBITA</span></h2>
-          <span class="red-divider red-divider--center" aria-hidden="true"></span>
-        </div>
-
         <div class="mod-split">
           <div class="mod-visual">
-            <img src="./assets/images/sub/mod-sinbita-skin-3d.png" alt="3D Skin Thermal Mechanism" loading="lazy" />
+            <img src="./assets/images/sub/mod-sinbita-areas.png" alt="SINBITA Treatment Areas" loading="lazy" />
           </div>
           <div class="mod-text">
-            <h3 class="mod-title">Multi-Stage <span class="text-red">Thermal Control</span></h3>
-            <p class="body-text">
-              Simultaneous mechanical compression and RF energy delivery achieve controlled, progressive
-              deep-tissue warming from 37&deg;C through 43&deg;C while maintaining epidermal comfort.
-            </p>
+            <h2 class="mod-title" data-i18n-en="THE APPLICATION OF SINBITA IS DETERMINED BASED ON THE DOCTOR'S JUDGMENT." data-i18n-ko="SINBITA의 시술 적용은 의료진의 전문적 판단에 따라 결정됩니다.">THE APPLICATION OF SINBITA IS DETERMINED BASED ON THE DOCTOR'S JUDGMENT.</h2>
+            <p class="mod-body" data-i18n-en="The HYBRID EX handpiece is designed to reduce pain during treatment through a non-invasive method. Based on STRIKING with 4 angles, 4 segments, 3 bars, and 3 Hz, it enables fat reduction using a DERMATHERPY method through RFP shots." data-i18n-ko="HYBRID EX 핸드피스는 비침습 방식으로 시술 중 통증을 줄이도록 설계되었습니다. 4각도·4세그먼트·3바·3Hz 기반의 스트라이킹 기술과 RFP 샷을 활용한 더마테라피(DERMATHERPY) 방식으로 정밀한 컨투어링을 지원합니다.">The HYBRID EX handpiece is designed to reduce pain during treatment through a non-invasive method. Based on STRIKING with 4 angles, 4 segments, 3 bars, and 3 Hz, it enables fat reduction using a DERMATHERPY method through RFP shots.</p>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="mod-full-visual" style="margin-top: 48px;">
+    <section class="mod-section mod-section--gray">
+      <div class="container">
+        <div class="mod-split">
+          
+          <div class="mod-video-card" data-video-file="./assets/videos/sinbita-compression-3d.mp4">
+            <p class="mod-video-card__status" data-i18n-en="In preparation" data-i18n-ko="3D 시술 영상 준비 중">In preparation</p>
+            <p class="mod-video-card__note" data-i18n-en="This video is intended to help with understanding and is for reference only." data-i18n-ko="본 영상은 시술 원리 이해를 돕기 위한 참고용 자료입니다.">This video is intended to help with understanding and is for reference only.</p>
+          </div>
+          <div class="mod-text">
+            <h2 class="mod-title" data-i18n-en="FLEXIBLE COMPRESSION CONTROL" data-i18n-ko="유연한 압박 제어 (Flexible Compression Control)">FLEXIBLE COMPRESSION CONTROL</h2>
+            <p class="mod-body" data-i18n-en="HYBRID EX is a non-incisional body contouring device that introduces a concept different from conventional procedures. It can be selectively applied to the desired treatment areas, and changes may be visually observed after the procedure. This technology combines a mechanical compression structure with contact sensing technology and an automatic control system, and is designed to enable more precise and safe treatments." data-i18n-ko="HYBRID EX는 기존 시술과 차별화된 개념의 비절개 바디 컨투어링 시스템입니다. 원하는 부위에 선택적으로 적용할 수 있으며, 기계적 압박 구조와 접촉 감지 센서·자동 제어 시스템을 결합해 더욱 정밀하고 안전한 시술을 지원합니다.">HYBRID EX is a non-incisional body contouring device that introduces a concept different from conventional procedures. It can be selectively applied to the desired treatment areas, and changes may be visually observed after the procedure. This technology combines a mechanical compression structure with contact sensing technology and an automatic control system, and is designed to enable more precise and safe treatments.</p>
+            
+          <div class="mod-patent">
+            <img src="./assets/images/sub/mod-patent-seal.png" alt="Patent Registration" loading="lazy" />
+            <span class="mod-patent__label" data-i18n-en="Patent Registration" data-i18n-ko="특허 등록">Patent Registration</span>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mod-section">
+      <div class="container">
+        <div class="mod-split">
+          
+          <div class="mod-video-card" data-video-file="./assets/videos/sinbita-target-3d.mp4">
+            <p class="mod-video-card__status" data-i18n-en="In preparation" data-i18n-ko="3D 시술 영상 준비 중">In preparation</p>
+            <p class="mod-video-card__note" data-i18n-en="This video is intended to help with understanding and is for reference only." data-i18n-ko="본 영상은 시술 원리 이해를 돕기 위한 참고용 자료입니다.">This video is intended to help with understanding and is for reference only.</p>
+          </div>
+          <div class="mod-text">
+            <p class="mod-body" data-i18n-en="SINBITA precisely targets the intended tissue areas, focusing on specific tissue areas. Realigning fat into a three-dimensional square structure and then delivers concentrated RF shots from both the left and right sides, compressing and acting on adipose tissue. Therefore, practitioners can contour the body and support lifting and slimming effects by contouring the targeted areas. Protecting the epidermis during the procedure is essential. This process is designed to help reduce pain, discomfort, and thermal stress during treatment." data-i18n-ko="SINBITA는 목표 조직 부위를 정밀하게 타기팅하여 지방층을 입체적인 사각 구조로 정렬한 뒤, 좌우 양측에서 집중된 고주파(RF) 샷을 전달해 압박·작용합니다. 시술 중 표피를 안전하게 보호하면서 통증과 열 스트레스를 줄이도록 설계되어 효과적인 바디 리프팅과 슬리밍 컨투어링을 돕습니다.">SINBITA precisely targets the intended tissue areas, focusing on specific tissue areas. Realigning fat into a three-dimensional square structure and then delivers concentrated RF shots from both the left and right sides, compressing and acting on adipose tissue. Therefore, practitioners can contour the body and support lifting and slimming effects by contouring the targeted areas. Protecting the epidermis during the procedure is essential. This process is designed to help reduce pain, discomfort, and thermal stress during treatment.</p>
+            
+          <div class="mod-patent">
+            <img src="./assets/images/sub/mod-patent-seal.png" alt="Patent Registration" loading="lazy" />
+            <span class="mod-patent__label" data-i18n-en="Patent Registration" data-i18n-ko="특허 등록">Patent Registration</span>
+          </div>
+          </div>
+        </div>
+        <div class="mod-full-visual" style="margin-top: 56px;">
           <img src="./assets/images/sub/mod-sinbita-thermal-4.png" alt="37C 38C 40C 43C Thermal Compression Stages" loading="lazy" />
         </div>
+      </div>
+    </section>
 
-        <div class="mod-full-visual" style="margin-top: 48px;">
-          <img src="./assets/images/sub/mod-sinbita-fat-dark.png" alt="Fat Cell Cracking and Melting Mechanism" loading="lazy" />
+    <section class="mod-section mod-section--gray">
+      <div class="container">
+        <div class="sec-head">
+          <h2 class="mod-title" data-i18n-en="Exclusively SINBITA." data-i18n-ko="오직 SINBITA만의 독자 메커니즘">Exclusively SINBITA.</h2>
+        </div>
+        <div class="mod-full-visual" style="margin-bottom: 48px;">
+          <img src="./assets/images/sub/mod-sinbita-fat-dark.png" alt="Fat Cell - Cell Cracking - Cell Melting" loading="lazy" />
+        </div>
+        <div class="mod-split">
+          
+          <div class="mod-video-card" data-video-file="./assets/videos/sinbita-mechanism-3d.mp4">
+            <p class="mod-video-card__status" data-i18n-en="In preparation" data-i18n-ko="3D 시술 영상 준비 중">In preparation</p>
+            <p class="mod-video-card__note" data-i18n-en="This video is intended to help with understanding and is for reference only." data-i18n-ko="본 영상은 시술 원리 이해를 돕기 위한 참고용 자료입니다.">This video is intended to help with understanding and is for reference only.</p>
+          </div>
+          <div class="mod-text">
+            <p class="mod-body" data-i18n-en="HYBRID EX forms the fat tissue into a three-dimensional shape during treatment and applies mechanical compression from both lateral sides. Rhythmic striking and compression at a constant Hz pattern are applied simultaneously, while RF (radio frequency) energy is delivered together. Through this combined action, RF energy may be efficiently delivered to the fat tissue." data-i18n-ko="HYBRID EX는 시술 중 지방 조직을 입체 형태로 형성하고 양측면에서 기계적 압박을 가합니다. 일정한 Hz 패턴의 리드미컬한 스트라이킹·압박과 고주파(RF) 에너지를 동시에 전달하여 지방 조직까지 효율적으로 에너지를 전달합니다.">HYBRID EX forms the fat tissue into a three-dimensional shape during treatment and applies mechanical compression from both lateral sides. Rhythmic striking and compression at a constant Hz pattern are applied simultaneously, while RF (radio frequency) energy is delivered together. Through this combined action, RF energy may be efficiently delivered to the fat tissue.</p>
+            
+          <div class="mod-patent">
+            <img src="./assets/images/sub/mod-patent-seal.png" alt="Patent Registration" loading="lazy" />
+            <span class="mod-patent__label" data-i18n-en="Patent Registration" data-i18n-ko="특허 등록">Patent Registration</span>
+          </div>
+          </div>
         </div>
       </div>
     </section>
-    <!-- END: [시술 원리 및 열 제어 메커니즘 영역] -->
 
-    <!-- START: [Before & After 안내 배너 영역] -->
-    <section class="sub-ba-section" id="before-after" aria-label="Before and After">
+    <!-- [Before & After 인증 배너 영역 - Figma 원본 디자인 1:1 유지 + Login 버튼 인터랙션] -->
+    <section class="sub-ba-section" id="before-after" aria-label="Before and After Login">
       <div class="container">
         <div class="sub-ba-banner">
-          <img src="./assets/images/sub-ba-banner.png" alt="Before and After Clinical Results" loading="lazy" />
-          <button type="button" class="sub-ba-login-btn" data-toast-pending="true">Login &rarr;</button>
-        </div>
-        <div class="sub-return-row">
-          <a href="./index.html#product" class="outline-btn">&larr; Return to Product Lineup</a>
-          <a href="./index.html#contact" class="primary-pill-btn">B2B Inquiry &rarr;</a>
+          <img src="./assets/images/sub-ba-banner.png" alt="Before & After - Login is required to view the Before & After of PIAMO LIFTING" class="sub-ba-banner__img" loading="lazy" />
+          <button type="button" class="sub-ba-login-overlay" data-modal-open="auth-modal" aria-label="Login to view Before and After">
+            <span>Login</span>
+            <span aria-hidden="true">&#8594;</span>
+          </button>
         </div>
       </div>
     </section>
-    <!-- END: [Before & After 안내 배너 영역] -->
   </main>
+  <!-- END: [메인 본문 영역] -->
 
+  <!-- [푸터 영역] -->
   <!-- START: [푸터 영역] -->
   <footer class="site-footer" id="site-footer" data-component="footer">
     <div class="container">
-      <a href="./index.html" aria-label="PIAMO LIFTING Main Home">
+      <div class="footer-logo-row">
         <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING Co.,Ltd." class="footer-logo" />
-      </a>
+      </div>
       <div class="footer-main">
         <div class="footer-offices">
           <div class="office-item">
@@ -293,24 +355,28 @@
           <div class="office-item">
             <img src="./assets/images/flag-jp.png" alt="Japan" class="office-item__flag" />
             <div class="office-item__info">
-              <p>Arca Central 14F, 1-2-1, Kinshi Sumida-ku Tokyo 130-0013 Japan</p>
-              <p class="office-item__meta"><span><strong>Tel</strong> +81-3-6659-4224</span></p>
+              <p>Arca Central 14F,1-2-1,Kinshi Sumida-ku Tokyo 130-0013 Japan</p>
+              <p class="office-item__meta">
+                <span><strong>Tel</strong> +81-3-6659-4224</span>
+              </p>
             </div>
           </div>
         </div>
         <div class="footer-actions">
-          <a href="./index.html#product" class="footer-btn footer-btn--dark"><span>Shopping<br />Mall</span><span aria-hidden="true">&rarr;</span></a>
-          <a href="./index.html#contact" class="footer-btn footer-btn--dark"><span>AS Center</span><span aria-hidden="true">&rarr;</span></a>
-          <a href="./index.html#product" class="footer-btn footer-btn--red"><span>Management Device</span><span aria-hidden="true">&rarr;</span></a>
-          <a href="./index.html#product" class="footer-btn footer-btn--red"><span>Home Care Device</span><span aria-hidden="true">&rarr;</span></a>
+          <a href="./index.html#product" class="footer-btn footer-btn--dark"><span>Shopping<br />Mall</span><span class="footer-btn__icon" aria-hidden="true">&#8594;</span></a>
+          <a href="./index.html#contact" class="footer-btn footer-btn--dark"><span>AS Center</span><span class="footer-btn__icon" aria-hidden="true">&#8594;</span></a>
+          <a href="./index.html#product" class="footer-btn footer-btn--red"><span>Management Device</span><span class="footer-btn__icon" aria-hidden="true">&#8594;</span></a>
+          <a href="./index.html#product" class="footer-btn footer-btn--red"><span>Home Care Device</span><span class="footer-btn__icon" aria-hidden="true">&#8594;</span></a>
         </div>
       </div>
+      <hr class="footer-divider" />
       <div class="footer-bottom">
         <div class="footer-notice">
           <p class="footer-notice__title">Notice</p>
           <p class="footer-notice__text">
-            This website is intended for international export only. Please note that automatic Korean
-            translation by web browsers may not accurately reflect the original content.
+            This website is intended for international export only.<br />
+            Please note that automatic Korean translation by web browsers may not accurately reflect the original content.<br />
+            Please do not refer to this Korean-translated information.
           </p>
         </div>
         <p class="footer-copy">COPYRIGHT &copy; 2025 PIAMO LIFTING. ALL RIGHTS RESERVED.</p>
@@ -319,8 +385,40 @@
   </footer>
   <!-- END: [푸터 영역] -->
 
-  <!-- START: [스크립트 상대경로 로드 영역] -->
+  <!-- [의사면허 및 바이어 인증 모달 영역] -->
+  <div class="modal-backdrop" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="auth-modal-title">Doctor License &amp; Buyer Verification</h2>
+          <p class="modal-subtitle">Verify your medical license or B2B buyer credentials to access clinical materials.</p>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-tabs" role="tablist" aria-label="Verification Type">
+        <button type="button" class="modal-tab is-active" role="tab" aria-selected="true" data-auth-tab="doctor">Doctor License</button>
+        <button type="button" class="modal-tab" role="tab" aria-selected="false" data-auth-tab="buyer">Global Buyer</button>
+      </div>
+      <form id="doctor-auth-form" class="modal-form" method="post" action="" data-api-endpoint="./api/auth/verify-doctor" data-auth-panel="doctor" novalidate>
+        <div class="field-group"><label for="doc-license" class="field-label">Medical License No. *</label><input type="text" id="doc-license" name="license_number" class="field-input" placeholder="5~6 digits" required /></div>
+        <div class="field-group"><label for="doc-name" class="field-label">Full Name *</label><input type="text" id="doc-name" name="doctor_name" class="field-input" placeholder="Doctor Name" required /></div>
+        <div class="field-group"><label for="doc-hospital" class="field-label">Clinic / Hospital *</label><input type="text" id="doc-hospital" name="hospital_name" class="field-input" placeholder="Clinic Name" required /></div>
+        <div class="field-group"><label for="doc-file" class="field-label">License Copy (Optional)</label><input type="file" id="doc-file" name="license_file" class="field-input" accept=".jpg,.jpeg,.png,.pdf" /></div>
+        <button type="submit" class="modal-submit-btn">Verify Doctor License</button>
+        <div class="form-feedback" data-auth-feedback="doctor" role="status" aria-live="polite" hidden></div>
+      </form>
+      <form id="buyer-auth-form" class="modal-form" method="post" action="" data-api-endpoint="./api/auth/verify-buyer" data-auth-panel="buyer" hidden novalidate>
+        <div class="field-group"><label for="buyer-company" class="field-label">Company Name *</label><input type="text" id="buyer-company" name="company_name" class="field-input" placeholder="Company Name" required /></div>
+        <div class="field-group"><label for="buyer-reg" class="field-label">Business Registration No. *</label><input type="text" id="buyer-reg" name="business_reg_no" class="field-input" placeholder="Registration Number" required /></div>
+        <div class="field-group"><label for="buyer-email" class="field-label">Corporate E-mail *</label><input type="email" id="buyer-email" name="buyer_email" class="field-input" placeholder="partner@company.com" required /></div>
+        <div class="field-group"><label for="buyer-file" class="field-label">Business Certificate (Optional)</label><input type="file" id="buyer-file" name="cert_file" class="field-input" accept=".jpg,.jpeg,.png,.pdf" /></div>
+        <button type="submit" class="modal-submit-btn">Verify B2B Buyer</button>
+        <div class="form-feedback" data-auth-feedback="buyer" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- [스크립트 상대경로 로드 영역] -->
   <script src="./js/main.js" defer></script>
-  <!-- END: [스크립트 상대경로 로드 영역] -->
 </body>
 </html>

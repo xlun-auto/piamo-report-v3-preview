@@ -5,46 +5,104 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-  <!-- START: [메타태그 및 Admin SEO 연동 영역] -->
-  <title data-seo-field="title">PIAMO LIFTING Co.,Ltd. | 3차 보고용 반응형 시안 (v3)</title>
-  <meta name="robots" content="noindex, nofollow" />
-  <meta name="description" data-seo-field="description" content="PIAMO LIFTING Co.,Ltd. 리뉴얼 3차 보고용 PC(1440px)·태블릿(1024px)·모바일(375px) 반응형 레이아웃 시안" />
-  <meta name="keywords" data-seo-field="keywords" content="PIAMO LIFTING, SINBITA CX 4.4, PIAMO NOBILITY, RF Lifting, Medical Device" />
+  <!-- ========================================================================
+       [메타태그 및 Admin SEO 연동 영역]
+       - 추후 관리자(Admin) SEO 관리 기능에서 동적으로 치환할 수 있도록
+         data-seo-field 속성과 표준 메타/OG 구조를 유지합니다.
+       ======================================================================== -->
+  <title data-seo-field="title">PIAMO LIFTING Co.,Ltd. | Advanced Lifting Technology</title>
+  <meta
+    name="description"
+    data-seo-field="description"
+    content="Made with the patents and technologies of PIAMO LIFTING. Advanced RF lifting medical device solutions for international export and clinical professionals."
+  />
+  <meta
+    name="keywords"
+    data-seo-field="keywords"
+    content="PIAMO LIFTING, SINBITA CX 4.4, PIAMO NOBILITY, RF Lifting, Medical Device, Aesthetic Equipment"
+  />
+  <meta name="robots" data-seo-field="robots" content="noindex, nofollow" />
+
+  <!-- [OG 태그 영역 - Admin SEO 연동] -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PIAMO LIFTING Co.,Ltd." />
-  <meta property="og:title" data-seo-field="og_title" content="PIAMO LIFTING Co.,Ltd." />
-  <meta property="og:description" data-seo-field="og_description" content="Advanced Lifting Technology - Medical Device B2B Official Website" />
+  <meta property="og:title" data-seo-field="og_title" content="PIAMO LIFTING Co.,Ltd. | Advanced Lifting Technology" />
+  <meta
+    property="og:description"
+    data-seo-field="og_description"
+    content="Made with the patents and technologies of PIAMO LIFTING. RF is a proven technology, continuously advancing in precision, safety, and effectiveness."
+  />
   <meta property="og:image" data-seo-field="og_image" content="./assets/images/hero-model.png" />
-  <!-- END: [메타태그 및 Admin SEO 연동 영역] -->
 
-  <!-- START: [웹폰트 로드 영역 - Plus Jakarta Sans + Pretendard] -->
+  <!-- [Twitter Card 메타태그 영역 - Admin SEO 연동] -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" data-seo-field="twitter_title" content="PIAMO LIFTING Co.,Ltd." />
+  <meta
+    name="twitter:description"
+    data-seo-field="twitter_description"
+    content="Advanced Lifting Technology - Medical Device B2B Official Website"
+  />
+  <meta name="twitter:image" data-seo-field="twitter_image" content="./assets/images/hero-model.png" />
+
+  <!-- [웹폰트 로드 영역 - Plus Jakarta Sans (영문/숫자) + Pretendard (한글)] -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <!-- END: [웹폰트 로드 영역 - Plus Jakarta Sans + Pretendard] -->
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
 
-  <!-- START: [스타일시트 상대경로 로드 영역] -->
+  <!-- [스타일시트 상대경로 로드 영역] -->
+  <link rel="stylesheet" href="./css/reset.css" />
   <link rel="stylesheet" href="./css/style.css" />
-  <!-- END: [스타일시트 상대경로 로드 영역] -->
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ========================================================================
+       [헤더 영역]
+       - 시안 기준: 좌측 PIAMO LIFTING CO.,LTD. 로고 / 우측 ENG 언어 버튼 + 햄버거 메뉴
+       - 백엔드 다국어(i18n) 및 의사면허·바이어 인증 접점은 우측 메뉴 드로어와 연동
+       ======================================================================== -->
   <!-- START: [헤더 영역] -->
   <header class="site-header" id="site-header" data-component="header">
     <div class="container header-inner">
       <a href="#top" class="brand-logo" aria-label="PIAMO LIFTING Co.,Ltd. Home">
-        <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING CO.,LTD." class="brand-logo__img" />
+        <img
+          src="./assets/images/logo-piamo.png"
+          alt="PIAMO LIFTING CO.,LTD."
+          class="brand-logo__img"
+          width="368"
+          height="24"
+        />
       </a>
+
       <div class="header-controls">
-        <button type="button" class="lang-pill" id="lang-btn" aria-label="Language indicator">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <!-- [언어 전환 버튼 - 다국어(i18n) 연동 지점] -->
+        <button type="button" class="lang-pill" id="lang-toggle-btn" data-lang="en" aria-label="Toggle language">
+          <svg class="lang-pill__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8" />
             <ellipse cx="12" cy="12" rx="4.2" ry="9.5" stroke="currentColor" stroke-width="1.6" />
             <line x1="2.5" y1="12" x2="21.5" y2="12" stroke="currentColor" stroke-width="1.6" />
           </svg>
-          <span>ENG</span>
+          <span id="lang-toggle-label">ENG</span>
         </button>
-        <button type="button" class="menu-trigger" id="menu-open-btn" aria-label="Open navigation menu" aria-controls="site-drawer" aria-expanded="false">
+
+        <!-- [전체 메뉴 드로어 버튼] -->
+        <button
+          type="button"
+          class="menu-trigger"
+          id="menu-open-btn"
+          aria-label="Open navigation menu"
+          aria-controls="site-drawer"
+          aria-expanded="false"
+        >
           <span class="menu-trigger__bar menu-trigger__bar--top"></span>
           <span class="menu-trigger__bar menu-trigger__bar--mid"></span>
           <span class="menu-trigger__bar menu-trigger__bar--bot"></span>
@@ -54,7 +112,11 @@
   </header>
   <!-- END: [헤더 영역] -->
 
-  <!-- START: [우측 슬라이드 내비게이션 드로어 영역] -->
+  <!-- ========================================================================
+       [우측 슬라이드 아코디언 내비게이션 드로어 영역]
+       - 햄버거 버튼 클릭 시 우측 슬라이드 오픈, 1depth 클릭 시 2depth 아코디언 펼침
+       - 하단 유틸리티: 의사면허·바이어 인증 버튼, 언어 전환, B2B 문의 바로가기
+       ======================================================================== -->
   <div class="site-drawer" id="site-drawer" aria-hidden="true">
     <div class="site-drawer__dim" data-drawer-close></div>
     <aside class="site-drawer__panel" role="dialog" aria-modal="true" aria-label="Site Navigation">
@@ -62,77 +124,81 @@
         <a href="#top" data-drawer-close aria-label="PIAMO LIFTING Home">
           <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING" class="site-drawer__logo" />
         </a>
-        <button type="button" class="site-drawer__close" data-drawer-close aria-label="Close menu">&times;</button>
       </div>
 
       <nav class="site-drawer__nav" aria-label="Main Menu">
         <ul class="drawer-acc-list">
+          <!-- 1depth: Product -->
           <li class="drawer-acc-item is-open" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="true" data-acc-trigger>
-              <span>PRODUCT</span>
+              <span data-i18n-en="PRODUCT" data-i18n-ko="제품 라인업">PRODUCT</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list drawer-sub-list--cols">
-                  <li><a href="./sub-sinbita.html" class="drawer-sub-link is-ready">SINBITA CX 4.4</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO NOBILITY</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO NOBILITY S</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO PAPID</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO VIOLA</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO BELLAVI Y</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO V</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO LOOKFACE</a></li>
-                  <li><a href="#pending" class="drawer-sub-link" data-toast-pending="true">PIAMO PICA</a></li>
+                  <li><a href="./sub-sinbita.html" class="drawer-sub-link">SINBITA CX 4.4</a></li>
+                  <li><a href="./sub-nobility.html" class="drawer-sub-link">PIAMO NOBILITY</a></li>
+                  <li><a href="./sub-nobility-s.html" class="drawer-sub-link">PIAMO NOBILITY S</a></li>
+                  <li><a href="./sub-papid.html" class="drawer-sub-link">PIAMO PAPID</a></li>
+                  <li><a href="./sub-viola.html" class="drawer-sub-link">PIAMO VIOLA</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO BELLAVI Y</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO V</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO LOOKFACE</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO PICA</a></li>
+                  <li><a href="#pending" data-toast-pending="true" class="drawer-sub-link">PIAMO FORTE</a></li>
                 </ul>
               </div>
             </div>
           </li>
 
+          <!-- 1depth: Technology -->
           <li class="drawer-acc-item" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="false" data-acc-trigger>
-              <span>TECHNOLOGY</span>
+              <span data-i18n-en="TECHNOLOGY" data-i18n-ko="핵심 기술">TECHNOLOGY</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list">
-                  <li><a href="#spot" class="drawer-sub-link" data-drawer-close>Spot of PIAMO LIFTING</a></li>
-                  <li><a href="#technology" class="drawer-sub-link" data-drawer-close>Technology of PIAMO LIFTING</a></li>
-                  <li><a href="#patent" class="drawer-sub-link" data-drawer-close>Certificate of Patent</a></li>
+                  <li><a href="#spot" class="drawer-sub-link" data-drawer-close data-i18n-en="Spot of PIAMO LIFTING" data-i18n-ko="피아모 리프팅 시술 부위">Spot of PIAMO LIFTING</a></li>
+                  <li><a href="#technology" class="drawer-sub-link" data-drawer-close data-i18n-en="Technology of PIAMO LIFTING" data-i18n-ko="피아모 리프팅 핵심 기술">Technology of PIAMO LIFTING</a></li>
+                  <li><a href="#patent" class="drawer-sub-link" data-drawer-close data-i18n-en="Certificate of Patent" data-i18n-ko="특허 인증서 (120+)">Certificate of Patent</a></li>
                 </ul>
               </div>
             </div>
           </li>
 
+          <!-- 1depth: Company -->
           <li class="drawer-acc-item" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="false" data-acc-trigger>
-              <span>COMPANY</span>
+              <span data-i18n-en="COMPANY" data-i18n-ko="기업 소개">COMPANY</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list">
-                  <li><a href="#ceo-history" class="drawer-sub-link" data-drawer-close>CEO's History</a></li>
-                  <li><a href="#awards" class="drawer-sub-link" data-drawer-close>Awards &amp; Achievements</a></li>
-                  <li><a href="#company-tabs" class="drawer-sub-link" data-drawer-close>Greeting &amp; IR</a></li>
-                  <li><a href="#certificate" class="drawer-sub-link" data-drawer-close>Certificate</a></li>
+                  <li><a href="#ceo-history" class="drawer-sub-link" data-drawer-close data-i18n-en="CEO's History" data-i18n-ko="CEO 연혁">CEO's History</a></li>
+                  <li><a href="#awards" class="drawer-sub-link" data-drawer-close data-i18n-en="Awards &amp; Achievements" data-i18n-ko="수상 및 표창">Awards &amp; Achievements</a></li>
+                  <li><a href="#company-tabs" class="drawer-sub-link" data-drawer-close data-i18n-en="Greeting &amp; IR" data-i18n-ko="인사말 및 IR">Greeting &amp; IR</a></li>
+                  <li><a href="#certificate" class="drawer-sub-link" data-drawer-close data-i18n-en="Certificate" data-i18n-ko="의료기기 인증서">Certificate</a></li>
                 </ul>
               </div>
             </div>
           </li>
 
+          <!-- 1depth: B2B Support -->
           <li class="drawer-acc-item" data-acc-item>
             <button type="button" class="drawer-acc-trigger" aria-expanded="false" data-acc-trigger>
-              <span>B2B SUPPORT</span>
+              <span data-i18n-en="B2B SUPPORT" data-i18n-ko="B2B 고객지원">B2B SUPPORT</span>
               <span class="drawer-acc-icon" aria-hidden="true"></span>
             </button>
             <div class="drawer-acc-panel">
               <div class="drawer-acc-panel__inner">
                 <ul class="drawer-sub-list">
-                  <li><a href="#contact" class="drawer-sub-link" data-drawer-close>Contact Us / Demo Request</a></li>
-                  <li><a href="#company-tabs" class="drawer-sub-link" data-drawer-close>Exhibition &amp; Conference</a></li>
+                  <li><a href="#contact" class="drawer-sub-link" data-drawer-close data-i18n-en="Contact Us / Demo Request" data-i18n-ko="도입 · 데모 문의">Contact Us / Demo Request</a></li>
+                  <li><a href="#company-tabs" class="drawer-sub-link" data-drawer-close data-i18n-en="Exhibition &amp; Conference" data-i18n-ko="전시회 &amp; 학회">Exhibition &amp; Conference</a></li>
                 </ul>
               </div>
             </div>
@@ -140,459 +206,815 @@
         </ul>
       </nav>
 
+      <!-- [하단 유틸리티 영역 - 의사면허/바이어 인증 · 언어 전환 · B2B 문의] -->
       <div class="site-drawer__footer">
-        <a href="#contact" class="drawer-cta-btn" data-drawer-close>B2B Inquiry / Demo Request</a>
+        <span class="drawer-auth-badge" id="auth-status-badge" hidden>Verified Partner</span>
+        <button type="button" class="drawer-auth-btn" data-modal-open="auth-modal" data-drawer-close>
+          Doctor License / Buyer Verification
+        </button>
+        <div class="drawer-util-row">
+          <button type="button" class="drawer-util-btn" data-drawer-lang-toggle>
+            <span data-i18n-en="Switch to KOR" data-i18n-ko="영문(ENG) 전환">Switch to KOR</span>
+          </button>
+          <a href="#contact" class="drawer-util-btn" data-drawer-close data-i18n-en="B2B Inquiry" data-i18n-ko="B2B 문의">B2B Inquiry</a>
+        </div>
       </div>
     </aside>
   </div>
-  <!-- END: [우측 슬라이드 내비게이션 드로어 영역] -->
 
+  <!-- ========================================================================
+       [메인 본문 영역]
+       ======================================================================== -->
+  <!-- START: [메인 본문 영역] -->
   <main id="main-content">
-    <!-- START: [히어로 배너 영역] -->
+    <!-- ======================================================================
+         [히어로 캐러셀 영역]
+         - 무한 루프 센터모드 슬라이딩 트랙: 좌/우 흐린 카드가 중앙으로 부드럽게 슬라이딩
+         ====================================================================== -->
     <section class="hero-section" id="top" aria-label="Featured Banners">
-      <div class="container">
-        <div class="hero-stage" id="hero-stage">
-          <button type="button" class="hero-arrow hero-arrow--prev" id="hero-prev" aria-label="Previous slide">&lsaquo;</button>
+      <div class="hero-viewport" id="hero-viewport">
+        <button type="button" class="hero-arrow hero-arrow--prev" id="hero-arrow-prev" aria-label="Previous hero slide">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
 
-          <div class="hero-slide is-active" data-hero-slide>
+        <div class="hero-track" id="hero-track">
+          <!-- Slide 1: PIAMO LIFTING (Model 1) -->
+          <article class="hero-slide is-active" data-slide-index="0">
             <div class="hero-card">
               <div class="hero-card__content">
-                <h1 class="hero-card__title">PIAMO<br />LIFTING</h1>
-                <div class="hero-progress" aria-hidden="true"><span class="hero-progress__bar" style="width: 25%"></span></div>
-                <p class="hero-card__subtitle">ADVANCED <span class="text-red">LIFTING</span> TECHNOLOGY</p>
+                <h1 class="hero-card__title" data-hero-title="0">PIAMO<br />LIFTING</h1>
+                <div class="hero-progress" aria-hidden="true">
+                  <span class="hero-progress__bar" style="left: 0%;"></span>
+                </div>
+                <p class="hero-card__subtitle" data-hero-subtitle="0">
+                  ADVANCED <span class="text-red">LIFTING</span> TECHNOLOGY
+                </p>
               </div>
               <div class="hero-card__visual">
-                <img src="./assets/images/hero-model.png" alt="PIAMO LIFTING Visual 1" />
+                <img src="./assets/images/hero-model.png" alt="PIAMO LIFTING Model 1" class="hero-card__img" />
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="hero-slide" data-hero-slide hidden>
+          <!-- Slide 2: PIAMO LIFTING (Model 2) -->
+          <article class="hero-slide" data-slide-index="1">
             <div class="hero-card">
               <div class="hero-card__content">
-                <h2 class="hero-card__title">PIAMO<br />LIFTING</h2>
-                <div class="hero-progress" aria-hidden="true"><span class="hero-progress__bar" style="width: 50%"></span></div>
-                <p class="hero-card__subtitle">PRECISION <span class="text-red">RF MEDICAL</span> SYSTEM</p>
+                <h2 class="hero-card__title" data-hero-title="1">PIAMO<br />LIFTING</h2>
+                <div class="hero-progress" aria-hidden="true">
+                  <span class="hero-progress__bar" style="left: 24%;"></span>
+                </div>
+                <p class="hero-card__subtitle" data-hero-subtitle="1">
+                  ADVANCED <span class="text-red">LIFTING</span> TECHNOLOGY
+                </p>
               </div>
               <div class="hero-card__visual">
-                <img src="./assets/images/hero-model-2.png" alt="PIAMO LIFTING Visual 2" />
+                <img src="./assets/images/hero-model-2.png" alt="PIAMO LIFTING Model 2" class="hero-card__img" />
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="hero-slide" data-hero-slide hidden>
+          <!-- Slide 3: NEW SINBITA CX 4.4 -->
+          <article class="hero-slide" data-slide-index="2" data-slide-href="./sub-sinbita.html">
             <div class="hero-card hero-card--light">
               <div class="hero-card__content">
-                <h2 class="hero-card__title">SINBITA<br />CX 4.4</h2>
-                <div class="hero-progress" aria-hidden="true"><span class="hero-progress__bar" style="width: 75%"></span></div>
-                <p class="hero-card__subtitle">NEW <span class="text-red">BODY CONTOURING</span> SYSTEM</p>
+                <h2 class="hero-card__title" data-hero-title="2">SINBITA<br />CX 4.4</h2>
+                <div class="hero-progress" aria-hidden="true">
+                  <span class="hero-progress__bar" style="left: 48%;"></span>
+                </div>
+                <p class="hero-card__subtitle" data-hero-subtitle="2">
+                  NEW <span class="text-red">BODY CONTOURING</span> SYSTEM
+                </p>
               </div>
               <div class="hero-card__visual">
-                <img src="./assets/images/hero-sinbita-cx44.png" alt="SINBITA CX 4.4" />
+                <img src="./assets/images/hero-sinbita-cx44.png" alt="NEW SINBITA CX 4.4" class="hero-card__img" />
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="hero-slide" data-hero-slide hidden>
+          <!-- Slide 4: NEW SINBITA TX 4.4 -->
+          <article class="hero-slide" data-slide-index="3" data-slide-href="./sub-sinbita.html">
             <div class="hero-card hero-card--light">
               <div class="hero-card__content">
-                <h2 class="hero-card__title">SINBITA<br />TX 4.4</h2>
-                <div class="hero-progress" aria-hidden="true"><span class="hero-progress__bar" style="width: 100%"></span></div>
-                <p class="hero-card__subtitle">FACE &amp; <span class="text-red">BODY INTEGRATED</span> CONTOURING</p>
+                <h2 class="hero-card__title" data-hero-title="3">SINBITA<br />TX 4.4</h2>
+                <div class="hero-progress" aria-hidden="true">
+                  <span class="hero-progress__bar" style="left: 72%;"></span>
+                </div>
+                <p class="hero-card__subtitle" data-hero-subtitle="3">
+                  FACE AND <span class="text-red">BODY CONTOURING</span>
+                </p>
               </div>
               <div class="hero-card__visual">
-                <img src="./assets/images/hero-sinbita-tx44.png" alt="SINBITA TX 4.4" />
+                <img src="./assets/images/hero-sinbita-tx44.png" alt="NEW SINBITA TX 4.4" class="hero-card__img" />
               </div>
             </div>
-          </div>
-
-          <button type="button" class="hero-arrow hero-arrow--next" id="hero-next" aria-label="Next slide">&rsaquo;</button>
+          </article>
         </div>
 
-        <div class="hero-dots" role="tablist" aria-label="Hero Slide Indicator">
-          <button type="button" class="hero-dot is-active" data-hero-dot="0" aria-label="Slide 1"></button>
-          <button type="button" class="hero-dot" data-hero-dot="1" aria-label="Slide 2"></button>
-          <button type="button" class="hero-dot" data-hero-dot="2" aria-label="Slide 3"></button>
-          <button type="button" class="hero-dot" data-hero-dot="3" aria-label="Slide 4"></button>
+        <button type="button" class="hero-arrow hero-arrow--next" id="hero-arrow-next" aria-label="Next hero slide">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <div class="hero-dots" role="tablist" aria-label="Hero slide indicators">
+          <button type="button" class="hero-dot is-active" data-hero-dot="0" aria-label="Slide 1" aria-selected="true"></button>
+          <button type="button" class="hero-dot" data-hero-dot="1" aria-label="Slide 2" aria-selected="false"></button>
+          <button type="button" class="hero-dot" data-hero-dot="2" aria-label="Slide 3" aria-selected="false"></button>
+          <button type="button" class="hero-dot" data-hero-dot="3" aria-label="Slide 4" aria-selected="false"></button>
         </div>
       </div>
     </section>
-    <!-- END: [히어로 배너 영역] -->
 
-    <!-- START: [브랜드 소개 및 공지 영역] -->
-    <section class="intro-section" aria-label="Brand Statement and Export Notice">
+    <!-- ======================================================================
+         [브랜드 소개 및 수출 전용 안내 영역]
+         ====================================================================== -->
+    <section class="intro-section" aria-label="Brand Introduction and Export Notice">
       <div class="container intro-grid">
         <div class="intro-statement">
           <h2 class="intro-statement__title">
             Made with the patents and technologies of<br />
             <span class="text-red">PIAMO LIFTING</span>
           </h2>
-          <span class="red-divider" aria-hidden="true"></span>
+          <span class="red-divider red-divider--center" aria-hidden="true"></span>
           <p class="intro-statement__desc">
-            While machine performance can be difficult to fully demonstrate, we believe clear information
-            about treatment principles and methods enables doctors and customers to make informed choices.<br class="pc-br" />
+            While machine performance can be difficult to fully demonstrate, we believe clear information<br class="pc-br" />
+            about treatment methods empowers consumers to make informed decisions.<br class="pc-br" />
             RF is a proven technology, continuously advancing in precision, safety, and effectiveness.
           </p>
         </div>
+
         <aside class="notice-card" aria-label="Export Notice">
-          <p class="notice-card__title">Notice</p>
+          <h3 class="notice-card__title">Notice</h3>
           <p class="notice-card__text">
-            This website is intended for international export only. Please note that automatic Korean
-            translation by web browsers may not accurately reflect the original content.
+            This website is intended for international export only. Please note that automatic Korean translation by web
+            browsers may not accurately reflect the original content. Please do not refer to this Korean-translated
+            information.
           </p>
         </aside>
       </div>
     </section>
-    <!-- END: [브랜드 소개 및 공지 영역] -->
 
-    <!-- START: [제품 라인업 영역] -->
+    <!-- ======================================================================
+         [제품 라인업 영역 - Product]
+         - 3열 10종 장비 카드 그리드 (추후 서브페이지 sub_*.html 연결 지점)
+         ====================================================================== -->
     <section class="product-section" id="product" aria-labelledby="product-heading">
       <div class="container">
         <div class="sec-head sec-head--center">
-          <h2 class="sec-title" id="product-heading">PRODUCT</h2>
+          <h2 class="sec-title" id="product-heading">Product</h2>
           <span class="red-divider red-divider--center" aria-hidden="true"></span>
-          <p class="sec-desc">Flagship RF Lifting &amp; Body Contouring Medical Systems</p>
         </div>
 
         <div class="product-grid">
           <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-sinbita-cx44.png" alt="SINBITA CX 4.4" loading="lazy" /></div>
-            <h3 class="product-card__name">SINBITA CX 4.4</h3>
-            <a href="./sub-sinbita.html" class="product-card__btn">view more</a>
+            <img src="./assets/images/product-sinbita-cx44.png" alt="SINBITA CX 4.4" class="product-card__img" loading="lazy" />
+            <a href="./sub-sinbita.html" class="product-card__btn" aria-label="SINBITA CX 4.4 view more">view more</a>
           </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-nobility.png" alt="PIAMO NOBILITY" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO NOBILITY</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-nobility-s.png" alt="PIAMO NOBILITY S" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO NOBILITY S</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-papid.png" alt="PIAMO PAPID" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO PAPID</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-viola.png" alt="PIAMO VIOLA" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO VIOLA</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-bellavi-y.png" alt="PIAMO BELLAVI Y" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO BELLAVI Y</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-piamo.png" alt="PIAMO" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-piamo-v.png" alt="PIAMO V" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO V</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-lookface.png" alt="PIAMO LOOKFACE" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO LOOKFACE</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-          <article class="product-card">
-            <div class="product-card__thumb"><img src="./assets/images/product-pica.png" alt="PIAMO PICA" loading="lazy" /></div>
-            <h3 class="product-card__name">PIAMO PICA</h3>
-            <a href="#pending" class="product-card__btn" data-toast-pending="true">view more</a>
-          </article>
-        </div>
 
-        <!-- START: [핵심 제품 상세 시안 프리뷰 영역] -->
-        <div class="featured-highlight" id="featured-highlight">
-          <div class="featured-highlight__info">
-            <span class="featured-badge">FLAGSHIP SYSTEM PREVIEW</span>
-            <h3 class="featured-highlight__title">SINBITA CX 4.4 / TX 4.4</h3>
-            <p class="featured-highlight__sub">HYBRID EX &middot; TOMO MX &middot; CONTRA FX</p>
-            <p class="body-text">
-              45+ years of clinical engineering experience combined with PIAMO LIFTING's patented
-              RF delivery architecture. Explore the flagship product detail page directly.
-            </p>
-            <div class="featured-highlight__actions">
-              <a href="./sub-sinbita.html" class="primary-pill-btn">View SINBITA Details &rarr;</a>
-            </div>
-          </div>
-          <div class="featured-highlight__visual">
-            <img src="./assets/images/hero-sinbita-cx44.png" alt="SINBITA CX 4.4 Flagship System" loading="lazy" />
-          </div>
+          <article class="product-card">
+            <img src="./assets/images/product-nobility.png" alt="PIAMO NOBILITY" class="product-card__img" loading="lazy" />
+            <a href="./sub-nobility.html" class="product-card__btn" aria-label="PIAMO NOBILITY view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-nobility-s.png" alt="PIAMO NOBILITY S" class="product-card__img" loading="lazy" />
+            <a href="./sub-nobility-s.html" class="product-card__btn" aria-label="PIAMO NOBILITY S view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-papid.png" alt="PIAMO PAPID" class="product-card__img" loading="lazy" />
+            <a href="./sub-papid.html" class="product-card__btn" aria-label="PIAMO PAPID view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-viola.png" alt="PIAMO VIOLA" class="product-card__img" loading="lazy" />
+            <a href="./sub-viola.html" class="product-card__btn" aria-label="PIAMO VIOLA view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-bellavi-y.png" alt="PIAMO BELLAVI Y" class="product-card__img" loading="lazy" />
+            <a href="#pending" data-toast-pending="true" class="product-card__btn" aria-label="PIAMO BELLAVI Y view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-piamo.png" alt="PIAMO" class="product-card__img" loading="lazy" />
+            <a href="#pending" data-toast-pending="true" class="product-card__btn" aria-label="PIAMO view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-piamo-v.png" alt="PIAMO V" class="product-card__img" loading="lazy" />
+            <a href="#pending" data-toast-pending="true" class="product-card__btn" aria-label="PIAMO V view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-pica.png" alt="PIAMO PICA" class="product-card__img" loading="lazy" />
+            <a href="#pending" data-toast-pending="true" class="product-card__btn" aria-label="PIAMO PICA view more">view more</a>
+          </article>
+
+          <article class="product-card">
+            <img src="./assets/images/product-lookface.png" alt="PIAMO LOOKFACE" class="product-card__img" loading="lazy" />
+            <a href="#pending" data-toast-pending="true" class="product-card__btn" aria-label="PIAMO LOOKFACE view more">view more</a>
+          </article>
         </div>
-        <!-- END: [핵심 제품 상세 시안 프리뷰 영역] -->
       </div>
     </section>
-    <!-- END: [제품 라인업 영역] -->
 
-    <!-- START: [시술 부위(Spot) 영역] -->
+    <!-- ======================================================================
+         [시술 부위 및 3D 영상 슬롯 영역 - Spot of PIAMO LIFTING]
+         - 좌측: 시안 3D 인체 시술 부위 그래픽 + 추후 3D 시술 영상(.mp4) 자동 교체 슬롯
+         - [3D 영상 교체] ./assets/videos/piamo-spot-3d.mp4 파일 배치 시 자동 재생 레이어 활성화
+         ====================================================================== -->
     <section class="spot-section" id="spot" aria-labelledby="spot-heading">
-      <div class="container spot-grid">
+      <div class="spot-grid">
+        <div class="spot-media" data-video-slot="spot-3d">
+          <img
+            src="./assets/images/spot-body.png"
+            alt="Treatment Areas: Face, Arms, Abdomen, Legs"
+            class="spot-media__img"
+            loading="lazy"
+          />
+          <!-- [3D 영상 슬롯] ./assets/videos/piamo-spot-3d.mp4 배치 시 이미지 위에 자동 표시 -->
+          <video
+            class="spot-media__video"
+            id="spot-3d-video"
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-label="PIAMO LIFTING 3D Treatment Areas Video"
+          >
+            <source src="./assets/videos/piamo-spot-3d.mp4" type="video/mp4" />
+          </video>
+        </div>
+
         <div class="spot-content">
-          <h2 class="sec-title" id="spot-heading">Spot of<br /><span class="text-red">PIAMO LIFTING</span></h2>
-          <span class="red-divider" aria-hidden="true"></span>
-          <p class="body-text">
-            While regulations restrict broad efficacy claims, transparent explanation of treatment
-            zones and RF principles empowers clinical specialists to make confident decisions across
-            facial and body care protocols.
+          <h2 class="sec-title" id="spot-heading">
+            Spot of <span class="text-red">PIAMO LIFTING</span>
+          </h2>
+          <span class="red-divider red-divider--center" aria-hidden="true"></span>
+          <p class="spot-content__desc">
+            There are many limitations in expressing the effectiveness of<br class="pc-br" />
+            machine performance both domestically and internationally.<br class="pc-br" />
+            However, we firmly believe that if the treatment method is clearly explained,<br class="pc-br" />
+            consumers will be able to make a decision on their own.<br class="pc-br" />
+            RF is a long-established and proven technology.
           </p>
-          <a href="#pending" class="outline-btn" data-toast-pending="true">View more +</a>
-        </div>
-        <div class="spot-visual">
-          <img src="./assets/images/spot-body.png" alt="Spot of PIAMO LIFTING Clinical Treatment Zones" loading="lazy" />
+          <a href="#contact" class="btn-outline-sm">view more +</a>
         </div>
       </div>
     </section>
-    <!-- END: [시술 부위(Spot) 영역] -->
 
-    <!-- START: [핵심 기술(Technology) 영역] -->
+    <!-- ======================================================================
+         [핵심 기술 영역 - Technology of PIAMO LIFTING]
+         - 풀블리드 #F3F5F7 배경 밴드 + 우측 블루 오브 그래픽
+         ====================================================================== -->
     <section class="tech-section" id="technology" aria-labelledby="tech-heading">
-      <div class="container tech-grid">
-        <div class="tech-visual">
-          <img src="./assets/images/tech-orbit.png" alt="Technology of PIAMO LIFTING" loading="lazy" />
-        </div>
+      <div class="tech-grid">
         <div class="tech-content">
-          <h2 class="sec-title" id="tech-heading">Technology of<br /><span class="text-red">PIAMO LIFTING</span></h2>
-          <span class="red-divider" aria-hidden="true"></span>
-          <p class="body-text">
-            Engineered with multi-depth RF energy control, vacuum-assisted volumetric shaping,
-            and patented QUATTRO &amp; SERRATO electrode geometries for reliable thermal precision.
+          <h2 class="sec-title" id="tech-heading">
+            Technology of<br />
+            <span class="text-red">PIAMO LIFTING</span>
+          </h2>
+          <span class="red-divider red-divider--center" aria-hidden="true"></span>
+          <p class="tech-content__desc">
+            There are many limitations in expressing the effectiveness of<br class="pc-br" />
+            machine performance both domestically and internationally.<br class="pc-br" />
+            RF is a long-established and proven technology.
           </p>
-          <a href="#pending" class="outline-btn" data-toast-pending="true">View more +</a>
+          <a href="#contact" class="btn-outline-sm">view more +</a>
+        </div>
+
+        <div class="tech-media">
+          <img
+            src="./assets/images/tech-orbit.png"
+            alt="Technology of PIAMO LIFTING - Body, Face, Nobility S, Sinbita"
+            class="tech-media__img"
+            loading="lazy"
+          />
         </div>
       </div>
     </section>
-    <!-- END: [핵심 기술(Technology) 영역] -->
 
-    <!-- START: [CEO 연혁 영역] -->
+    <!-- ======================================================================
+         [CEO 연혁 영역 - CEO's History]
+         - 좌측 풀블리드 사옥 사진 / 우측 기간별 탭(2011-present, 2001-2010, 1985-2000)
+         ====================================================================== -->
     <section class="history-section" id="ceo-history" aria-labelledby="history-heading">
-      <div class="container history-grid">
-        <div class="history-visual">
-          <img src="./assets/images/ceo-building.png" alt="PIAMO LIFTING Headquarters" loading="lazy" />
+      <div class="history-grid">
+        <div class="history-media">
+          <img
+            src="./assets/images/ceo-building.png"
+            alt="PIAMO LIFTING Co.,Ltd. Headquarters Building"
+            class="history-media__img"
+            loading="lazy"
+          />
         </div>
+
         <div class="history-content">
-          <p class="sec-eyebrow">CEO WON-HEE PARK</p>
-          <h2 class="sec-title" id="history-heading"><span class="text-red">PIAMO LIFTING</span><br />CEO's History</h2>
+          <p class="history-eyebrow">Mr. Won-hee Park</p>
+          <h2 class="sec-title sec-title--left" id="history-heading">
+            <span class="text-red">PIAMO LIFTING</span><br />
+            CEO's History
+          </h2>
           <span class="red-divider" aria-hidden="true"></span>
-          <p class="body-text history-intro">
-            Founder and CEO Won-hee Park has dedicated over 35 years to medical device R&amp;D
-            and precision manufacturing excellence.
+
+          <p class="history-intro">
+            Mr. Won-hee Park is the Chief Executive Officer (CEO) for PIAMO LIFTING Co.,Ltd.<br class="pc-br" />
+            Mr. Won-hee Park is an industry veteran with more than 35 years' experience in the research,<br class="pc-br" />
+            development and production of medical devices.
           </p>
 
-          <div class="history-tabs" role="tablist" aria-label="CEO History Periods">
-            <button type="button" class="history-tab is-active" role="tab" aria-selected="true" data-history-tab="p1">2011 - Now</button>
-            <button type="button" class="history-tab" role="tab" aria-selected="false" data-history-tab="p2">2001 - 2010</button>
-            <button type="button" class="history-tab" role="tab" aria-selected="false" data-history-tab="p3">~ 2000</button>
+          <div class="history-tabs" role="tablist" aria-label="CEO History Period">
+            <button
+              type="button"
+              class="history-tab is-active"
+              role="tab"
+              aria-selected="true"
+              data-history-tab="2011-present"
+            >
+              2011-present
+            </button>
+            <button
+              type="button"
+              class="history-tab"
+              role="tab"
+              aria-selected="false"
+              data-history-tab="2001-2010"
+            >
+              2001-2010
+            </button>
+            <button
+              type="button"
+              class="history-tab"
+              role="tab"
+              aria-selected="false"
+              data-history-tab="1985-2000"
+            >
+              1985-2000
+            </button>
           </div>
 
-          <div class="history-panel" data-history-panel="p1">
-            <ul class="history-list">
-              <li><strong>2023.12 - Now</strong><span>Director, Gyeongsangbuk-do Sports Council</span></li>
-              <li><strong>2022.05</strong><span>Established PIAMO LIFTING Co.,Ltd.</span></li>
-              <li><strong>2015.08</strong><span>Established Enson Co.,Ltd.</span></li>
-              <li><strong>2012.03 - 2015.03</strong><span>9th-10th Chairman, Gyeongsan Chamber of Commerce</span></li>
+          <div class="history-panels">
+            <!-- 2011-present (기본 활성) -->
+            <ul class="history-list" data-history-panel="2011-present">
+              <li class="history-item">
+                <span class="history-item__date">2023.12 - to date</span>
+                <span class="history-item__text">Registered as director of Gyeongbuk Sports Association</span>
+              </li>
+              <li class="history-item">
+                <span class="history-item__date">2022.05</span>
+                <span class="history-item__text">Establishment of PIAMO LIFTING Co.,Ltd.</span>
+              </li>
+              <li class="history-item">
+                <span class="history-item__date">2015.08</span>
+                <span class="history-item__text">Establishment of NSON Corporation</span>
+              </li>
+              <li class="history-item">
+                <span class="history-item__date">2012.03 - 2015.03</span>
+                <span class="history-item__text">
+                  9th ~10th President of Chamber of Commerce in Gyeongsangbuk-do Gyeongsan Office
+                </span>
+              </li>
             </ul>
-          </div>
-          <div class="history-panel" data-history-panel="p2" hidden>
-            <ul class="history-list">
-              <li><strong>2005.11</strong><span>Dong-top Industrial Medal of Korea Precision Technology (No. 1811)</span></li>
-              <li><strong>2001.11</strong><span>Prime Minister's Award (No. 111311)</span></li>
+
+            <!-- 2001-2010 (추후 백엔드/원고 연동 데이터) -->
+            <ul class="history-list" data-history-panel="2001-2010" hidden>
+              <li class="history-item">
+                <span class="history-item__date">2005.11</span>
+                <span class="history-item__text">
+                  Dong top Industrial Medal of Korea Precision Technology Promotion Conference (No.1811)
+                </span>
+              </li>
+              <li class="history-item">
+                <span class="history-item__date">2001.11</span>
+                <span class="history-item__text">Prime Minister's Award (No. 111311)</span>
+              </li>
             </ul>
-          </div>
-          <div class="history-panel" data-history-panel="p3" hidden>
-            <ul class="history-list">
-              <li><strong>1999.10</strong><span>Presidential Award of National Industrial Venture Business (No. 123274)</span></li>
-              <li><strong>1985 - 1998</strong><span>Precision Medical Device R&amp;D and Manufacturing</span></li>
+
+            <!-- 1985-2000 (추후 백엔드/원고 연동 데이터) -->
+            <ul class="history-list" data-history-panel="1985-2000" hidden>
+              <li class="history-item">
+                <span class="history-item__date">1999.10</span>
+                <span class="history-item__text">
+                  Presidential Award of National Industrial Venture Business (No.123274)
+                </span>
+              </li>
+              <li class="history-item">
+                <span class="history-item__date">1985 - 1998</span>
+                <span class="history-item__text">
+                  Research, development and production of precision medical devices
+                </span>
+              </li>
             </ul>
           </div>
         </div>
       </div>
     </section>
-    <!-- END: [CEO 연혁 영역] -->
 
-    <!-- START: [수상 내역 영역] -->
+    <!-- ======================================================================
+         [수상 내역 영역 - Awards and Achievements]
+         ====================================================================== -->
     <section class="awards-section" id="awards" aria-labelledby="awards-heading">
       <div class="container awards-grid">
-        <div class="awards-copy">
-          <p class="sec-eyebrow">AWARDS &amp; ACHIEVEMENTS</p>
-          <h2 class="sec-title" id="awards-heading"><span class="text-red">PIAMO LIFTING</span><br />Excellence</h2>
+        <div class="awards-intro">
+          <p class="awards-eyebrow">Awards and Achievements</p>
+          <h2 class="sec-title sec-title--left" id="awards-heading">
+            <span class="text-red">PIAMO LIFTING</span><br />
+            Excellence
+          </h2>
           <span class="red-divider" aria-hidden="true"></span>
-          <p class="body-text">
-            National honors awarded by the Republic of Korea to founder Won-hee Park in recognition
-            of contributions to medical device technology.
+          <p class="awards-desc">
+            This is the national honor awarded by the Republic of Korea to Mr. Won-hee Park, the founder of
+            PIAMO LIFTING, in recognition of his contributions to medical device technology.
           </p>
         </div>
+
         <div class="awards-cards">
           <article class="award-card">
-            <div class="award-card__medal"><img src="./assets/images/award-prime-minister.png" alt="Prime Minister Award" loading="lazy" /></div>
+            <div class="award-card__medal">
+              <img src="./assets/images/award-prime-minister.png" alt="Prime Minister's Award Medal" loading="lazy" />
+            </div>
             <h3 class="award-card__date">In Nov. 2001</h3>
-            <p class="award-card__desc">Prime Minister's Award<br />(No. 111311)</p>
+            <p class="award-card__desc">
+              Prime Minister's Award<br />
+              (No. 111311)
+            </p>
           </article>
+
           <article class="award-card">
-            <div class="award-card__medal"><img src="./assets/images/award-industrial-medal.png" alt="Dong-top Industrial Medal" loading="lazy" /></div>
+            <div class="award-card__medal">
+              <img src="./assets/images/award-industrial-medal.png" alt="Dong top Industrial Medal" loading="lazy" />
+            </div>
             <h3 class="award-card__date">In Nov. 2005</h3>
-            <p class="award-card__desc">Dong-top Industrial Medal<br />(No. 1811)</p>
+            <p class="award-card__desc">
+              Dong top Industrial Medal of<br />
+              Korea Precision Technology<br />
+              Promotion Conference (No.1811)
+            </p>
           </article>
+
           <article class="award-card">
-            <div class="award-card__medal"><img src="./assets/images/award-presidential.png" alt="Presidential Award" loading="lazy" /></div>
-            <h3 class="award-card__date">In Oct. 1999</h3>
-            <p class="award-card__desc">Presidential Award<br />(No. 123274)</p>
+            <div class="award-card__medal">
+              <img src="./assets/images/award-presidential.png" alt="Presidential Award Medal" loading="lazy" />
+            </div>
+            <h3 class="award-card__date">In Oct.1999</h3>
+            <p class="award-card__desc">
+              Presidential Award of<br />
+              National Industrial<br />
+              Venture Business (No.123274)
+            </p>
           </article>
         </div>
       </div>
     </section>
-    <!-- END: [수상 내역 영역] -->
 
-    <!-- START: [특허 인증서 영역] -->
+    <!-- ======================================================================
+         [특허 인증 영역 - Certificate of Patent]
+         - 풀블리드 #F3F5F7 배경 밴드
+         ====================================================================== -->
     <section class="patent-section" id="patent" aria-labelledby="patent-heading">
       <div class="container">
         <div class="sec-head sec-head--center">
-          <h2 class="sec-title" id="patent-heading">Certificate of <span class="text-red">Patent</span></h2>
+          <p class="patent-eyebrow">Certificate of Patent</p>
+          <h2 class="sec-title" id="patent-heading">
+            <span class="text-red">PIAMO LIFTING</span> Technology
+          </h2>
           <span class="red-divider red-divider--center" aria-hidden="true"></span>
+          <p class="patent-sub">
+            The CEO, Won-hee Park, has registered and obtained <strong class="patent-count">120</strong> patents and
+            design rights.<br />
+            <span class="patent-sub--dark">Skin treatment device equipped with a needle array and its operating method.</span>
+          </p>
         </div>
-        <div class="patent-visual">
-          <img src="./assets/images/patents-gallery.png" alt="PIAMO LIFTING Patent Certificates" loading="lazy" />
+
+        <div class="patent-gallery">
+          <img
+            src="./assets/images/patents-gallery.png"
+            alt="PIAMO LIFTING Registered Patent Certificates"
+            class="patent-gallery__img"
+            loading="lazy"
+          />
         </div>
       </div>
     </section>
-    <!-- END: [특허 인증서 영역] -->
 
-    <!-- START: [문의하기(Contact Us) 영역] -->
+    <!-- ======================================================================
+         [B2B 도입 및 제품 문의 영역 - Contact Us]
+         - 백엔드 API 연동 지점: data-api-endpoint="./api/contact"
+         ====================================================================== -->
     <section class="contact-section" id="contact" aria-labelledby="contact-heading">
-      <div class="container">
+      <div class="container contact-container">
         <div class="sec-head sec-head--center">
           <h2 class="sec-title" id="contact-heading">Contact Us</h2>
           <span class="red-divider red-divider--center" aria-hidden="true"></span>
+          <p class="contact-sub">Thank you for your trust and support for PIAMO LIFTING</p>
         </div>
 
-        <form class="contact-form" id="contact-form" method="post" action="" data-api-endpoint="./api/inquiry" novalidate>
-          <div class="type-row">
-            <span class="field-label">Inquiry Type</span>
-            <div class="type-btn-group" role="group" aria-label="Inquiry Type">
-              <button type="button" class="type-btn is-active" data-inquiry-type="Product">Product</button>
-              <button type="button" class="type-btn" data-inquiry-type="Distribution">Global B2B</button>
-              <button type="button" class="type-btn" data-inquiry-type="Demo">Demo Request</button>
-              <button type="button" class="type-btn" data-inquiry-type="AS">A/S &amp; Support</button>
+        <form
+          id="contact-form"
+          class="contact-form"
+          method="post"
+          action=""
+          data-api-endpoint="./api/contact"
+          novalidate
+        >
+          <div class="contact-grid">
+            <div class="field-group">
+              <label for="first-name" class="field-label">First Name</label>
+              <input
+                type="text"
+                id="first-name"
+                name="first_name"
+                class="field-input"
+                placeholder="Please enter your first name"
+                required
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="last-name" class="field-label">Last Name</label>
+              <input
+                type="text"
+                id="last-name"
+                name="last_name"
+                class="field-input"
+                placeholder="Please enter your last name"
+                required
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="country" class="field-label">Country</label>
+              <input
+                type="text"
+                id="country"
+                name="country"
+                class="field-input"
+                placeholder="Please enter your Country"
+                required
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="company" class="field-label">Company</label>
+              <input
+                type="text"
+                id="company"
+                name="company"
+                class="field-input"
+                placeholder="Please enter your Company"
+                required
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="phone" class="field-label">Phone</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="field-input"
+                placeholder="Please enter your Phone"
+                required
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="email" class="field-label">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="field-input"
+                placeholder="Please enter your E-mail"
+                required
+              />
             </div>
           </div>
 
-          <div class="contact-grid">
-            <div class="field-group">
-              <label for="inq-name" class="field-label">Name *</label>
-              <input type="text" id="inq-name" name="name" class="field-input" placeholder="Your full name" required />
+          <div class="field-group field-group--type">
+            <span class="field-label">Inquiry Type</span>
+            <input type="hidden" id="inquiry-type-input" name="inquiry_type" value="Demo Request" />
+            <div class="type-btn-group" role="group" aria-label="Inquiry Type">
+              <button type="button" class="type-btn is-active" data-inquiry-type="Demo Request">Demo Request</button>
+              <button type="button" class="type-btn" data-inquiry-type="Product Questions">Product Questions</button>
+              <button type="button" class="type-btn" data-inquiry-type="A/S Application">A/S Application</button>
             </div>
-            <div class="field-group">
-              <label for="inq-company" class="field-label">Company / Clinic *</label>
-              <input type="text" id="inq-company" name="company" class="field-input" placeholder="Hospital or distributor name" required />
-            </div>
-            <div class="field-group">
-              <label for="inq-email" class="field-label">E-mail *</label>
-              <input type="email" id="inq-email" name="email" class="field-input" placeholder="partner@company.com" required />
-            </div>
-            <div class="field-group">
-              <label for="inq-phone" class="field-label">Phone</label>
-              <input type="tel" id="inq-phone" name="phone" class="field-input" placeholder="+82-10-0000-0000" />
-            </div>
-            <div class="field-group field-group--full">
-              <label for="inq-message" class="field-label">Message *</label>
-              <textarea id="inq-message" name="message" class="field-textarea" placeholder="Please share the product model and inquiry details." required></textarea>
-            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="inquiry-details" class="field-label">Inquiry details</label>
+            <textarea id="inquiry-details" name="inquiry_details" class="field-textarea"></textarea>
           </div>
 
           <div class="contact-bottom">
-            <label class="checkbox-label">
-              <input type="checkbox" id="inq-agree" required />
-              <span>I agree to the Privacy Policy.</span>
+            <label class="privacy-check">
+              <input type="checkbox" id="privacy-agree" name="privacy_agreed" required />
+              <span>
+                I agree to the Privacy Policy.
+                <a href="#privacy-policy" class="privacy-link" data-policy-link="privacy">Learn more</a>
+              </span>
             </label>
+
             <button type="submit" class="inquiry-submit-btn">
-              <span>Submit Inquiry</span>
-              <span class="inquiry-submit-btn__circle" aria-hidden="true">&rarr;</span>
+              <span>Inquiry</span>
+              <span class="inquiry-submit-btn__circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
             </button>
           </div>
-          <p class="form-feedback" id="contact-feedback" role="status" aria-live="polite" hidden></p>
+
+          <div id="contact-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
         </form>
       </div>
     </section>
-    <!-- END: [문의하기(Contact Us) 영역] -->
 
-    <!-- START: [기업 정보 탭 영역] -->
-    <section class="company-tabs-section" id="company-tabs" aria-label="Company Information">
+    <!-- ======================================================================
+         [기업 소개 탭 영역 - Greeting / Exhibition & Conference / Before & After / Clinic / IR]
+         - Before & After, Clinic 탭은 추후 의사면허/바이어 인증 연동(data-auth-required) 지원
+         ====================================================================== -->
+    <section class="company-tabs-section" id="company-tabs" aria-label="Company Information Tabs">
       <div class="container">
-        <div class="company-tablist" role="tablist" aria-label="Company Info Tabs">
-          <button type="button" class="company-tab is-active" role="tab" aria-selected="true" data-company-tab="greeting">Greeting</button>
-          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="exhibition">Exhibition</button>
-          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="ba">Before &amp; After</button>
-          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="clinic">Clinic</button>
-          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="ir">IR</button>
+        <div class="company-tablist" role="tablist" aria-label="Company Information">
+          <button type="button" class="company-tab is-active" role="tab" aria-selected="true" data-company-tab="greeting">
+            Greeting
+          </button>
+          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="exhibition">
+            Exhibition &amp; Conference
+          </button>
+          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="before-after">
+            Before &amp; After
+          </button>
+          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="clinic">
+            Clinic
+          </button>
+          <button type="button" class="company-tab" role="tab" aria-selected="false" data-company-tab="ir">
+            IR
+          </button>
         </div>
 
+        <!-- Tab 1: Greeting (기본 활성) -->
         <div class="company-panel" data-company-panel="greeting">
           <div class="greeting-grid">
-            <div>
-              <p class="greeting-eyebrow">PIAMO LIFTING Co.,Ltd.</p>
-              <h3 class="greeting-title">Advancing Safe &amp; Patented<br /><span class="text-red">RF Lifting Engineering</span></h3>
-            </div>
-            <div class="greeting-body">
-              <p class="body-text">
-                Hello, I am Won-hee Park, CEO of PIAMO LIFTING Co.,Ltd. Backed by more than three
-                decades of precision medical equipment development, our mission is to deliver clinically
-                dependable RF lifting systems grounded in transparent engineering principles.
+            <div class="greeting-left">
+              <p class="greeting-eyebrow">PIAMO LIFTING Greeting</p>
+              <h2 class="greeting-title">
+                Thank you for your<br />
+                trust and support for<br />
+                <span class="text-red">PIAMO LIFTING</span>
+              </h2>
+              <span class="red-divider" aria-hidden="true"></span>
+              <p class="greeting-ceo">
+                <strong>Mr. Won-hee Park</strong><br />
+                <span>CEO of PIAMO LIFTING</span>
               </p>
-              <p class="body-text">
-                We continue to expand global partnerships across Asia, Europe, and the Americas with
-                certified quality management (GMP, ISO 13485) and proprietary patent portfolios.
+            </div>
+
+            <div class="greeting-body">
+              <p>
+                Established in May 2022, PIAMO LIFTING has developed medical devices for aesthetic purposes by applying RF
+                technology. We aim to realize an era of human happiness, where people desire to live long with a blooming
+                beauty and to age beautifully.
+              </p>
+              <p>
+                With a strong commitment to creating the best products, we have filed approximately 120 patents and
+                devoted many years to developing devices equipped with patented technologies.<br />
+                We approached product development with the motto that if you're not different, you won't survive.
+              </p>
+              <p>
+                The CEO has 40 years of experience in the development and manufacturing of medical devices. By
+                prioritizing patent registration, we advanced product development, which ultimately led to the
+                establishment of our company. Today, we have grown into a company that owns its own hardware and software
+                source code.
+              </p>
+              <p>
+                We are committed to developing new products that integrate AI technology with medical engineering, aiming
+                to promote both human health and beauty in the future. We strive to become a company that contributes to
+                the human happiness index by researching and developing medical devices that are safe and convenient for
+                healthcare professionals, as well as pain-free and burden-free, and reassuring for patients.
               </p>
             </div>
           </div>
         </div>
+
+        <!-- Tab 2: Exhibition & Conference -->
         <div class="company-panel" data-company-panel="exhibition" hidden>
-          <div class="tab-placeholder-box"><h3>Exhibition &amp; Conference</h3><p>전시회·학회 게시판 영역 (추후 백엔드 연동 예정)</p></div>
+          <div class="tab-placeholder-box">
+            <h3>Exhibition &amp; Conference</h3>
+            <p>Global medical aesthetic exhibition and academic conference schedule will be loaded here via backend CMS.</p>
+          </div>
         </div>
-        <div class="company-panel" data-company-panel="ba" hidden>
-          <div class="tab-placeholder-box"><h3>Before &amp; After</h3><p>의료인·바이어 인증 연동 예정 영역</p></div>
+
+        <!-- Tab 3: Before & After (의료인/바이어 인증 연동 대상) -->
+        <div class="company-panel" data-company-panel="before-after" data-auth-required="true" hidden>
+          <div class="tab-placeholder-box">
+            <h3>Before &amp; After (Medical Professionals Only)</h3>
+            <p>Clinical before &amp; after cases require Doctor License or B2B Buyer verification.</p>
+            <button type="button" class="btn-outline-sm" data-modal-open="auth-modal">Verify Doctor / Buyer</button>
+          </div>
         </div>
+
+        <!-- Tab 4: Clinic -->
         <div class="company-panel" data-company-panel="clinic" hidden>
-          <div class="tab-placeholder-box"><h3>Global Partner Clinic</h3><p>도입 병·의원 안내 영역 (추후 DB 연동 예정)</p></div>
+          <div class="tab-placeholder-box">
+            <h3>Global Partner Clinics</h3>
+            <p>Authorized PIAMO LIFTING clinic directory will be connected via backend database.</p>
+          </div>
         </div>
+
+        <!-- Tab 5: IR -->
         <div class="company-panel" data-company-panel="ir" hidden>
-          <div class="tab-placeholder-box"><h3>Investor Relations (IR)</h3><p>기업 공시 및 IR 자료 영역 (추후 백엔드 연동 예정)</p></div>
+          <div class="tab-placeholder-box">
+            <h3>Investor Relations (IR)</h3>
+            <p>Corporate announcements and IR materials will be managed through the Admin CMS.</p>
+          </div>
         </div>
       </div>
     </section>
-    <!-- END: [기업 정보 탭 영역] -->
 
-    <!-- START: [의료기기 인증서 영역] -->
+    <!-- ======================================================================
+         [의료기기 인증 영역 - PIAMO LIFTING Certificate]
+         - 상단 4열 + 구분선 + 하단 3열 중앙 정렬
+         ====================================================================== -->
     <section class="cert-section" id="certificate" aria-labelledby="cert-heading">
       <div class="container">
         <div class="sec-head sec-head--center">
-          <h2 class="sec-title" id="cert-heading"><span class="text-red">PIAMO LIFTING</span> Certificate</h2>
+          <h2 class="sec-title" id="cert-heading">
+            <span class="text-red">PIAMO LIFTING</span> Certificate
+          </h2>
           <span class="red-divider red-divider--center" aria-hidden="true"></span>
         </div>
-        <div class="cert-row cert-row--top">
-          <div class="cert-item"><img src="./assets/images/cert-gmp.png" alt="GMP" loading="lazy" /></div>
-          <div class="cert-item"><img src="./assets/images/cert-bsi.png" alt="BSI ISO 13485" loading="lazy" /></div>
-          <div class="cert-item"><img src="./assets/images/cert-mfds-1.png" alt="MFDS 1" loading="lazy" /></div>
-          <div class="cert-item"><img src="./assets/images/cert-mfds-2.png" alt="MFDS 2" loading="lazy" /></div>
-        </div>
-        <div class="cert-row cert-row--bottom">
-          <div class="cert-item"><img src="./assets/images/cert-koita.png" alt="KOITA" loading="lazy" /></div>
-          <div class="cert-item"><img src="./assets/images/cert-venture.png" alt="Venture Business" loading="lazy" /></div>
-          <div class="cert-item"><img src="./assets/images/cert-brazil.png" alt="Brazil Certification" loading="lazy" /></div>
-        </div>
+
+        <ul class="cert-row cert-row--top">
+          <li class="cert-item">
+            <div class="cert-item__img-wrap">
+              <img src="./assets/images/cert-gmp.png" alt="Certificate of GMP" loading="lazy" />
+            </div>
+            <p class="cert-item__label">Certificate of GMP</p>
+          </li>
+          <li class="cert-item">
+            <div class="cert-item__img-wrap">
+              <img src="./assets/images/cert-bsi.png" alt="Certificate of Registration - bsi." loading="lazy" />
+            </div>
+            <p class="cert-item__label">Certificate of Registration</p>
+          </li>
+          <li class="cert-item">
+            <div class="cert-item__img-wrap">
+              <img src="./assets/images/cert-brazil.png" alt="DIÁRIO OFICIAL DA UNIÃO" loading="lazy" />
+            </div>
+            <p class="cert-item__label">DIÁRIO OFICIAL DA UNIÃO</p>
+          </li>
+          <li class="cert-item">
+            <div class="cert-item__img-wrap">
+              <img src="./assets/images/cert-mfds-1.png" alt="License for Medical Device Manufacturing" loading="lazy" />
+            </div>
+            <p class="cert-item__label">License for Medical<br />Device Manufacturing</p>
+          </li>
+        </ul>
+
+        <hr class="cert-divider" />
+
+        <ul class="cert-row cert-row--bottom">
+          <li class="cert-item">
+            <div class="cert-item__img-wrap">
+              <img src="./assets/images/cert-mfds-2.png" alt="Medical Device Manufacturing License" loading="lazy" />
+            </div>
+            <p class="cert-item__label">Medical Device<br />Manufacturing License</p>
+          </li>
+          <li class="cert-item">
+            <div class="cert-item__img-wrap">
+              <img src="./assets/images/cert-venture.png" alt="Certificate of Venture Enterprise" loading="lazy" />
+            </div>
+            <p class="cert-item__label">Certificate of<br />Venture Enterprise</p>
+          </li>
+          <li class="cert-item">
+            <div class="cert-item__img-wrap">
+              <img src="./assets/images/cert-koita.png" alt="Certificate of Accreditation for Corporate Research Institute" loading="lazy" />
+            </div>
+            <p class="cert-item__label">Certificate of Accreditation for<br />Corporate Research Institute</p>
+          </li>
+        </ul>
       </div>
     </section>
-    <!-- END: [의료기기 인증서 영역] -->
   </main>
+  <!-- END: [메인 본문 영역] -->
 
+  <!-- ========================================================================
+       [푸터 영역]
+       - #F3F5F7 배경, 한국/일본 지사 정보, 우측 2x2 바로가기 버튼, 수출 전용 Notice, 저작권
+       ======================================================================== -->
   <!-- START: [푸터 영역] -->
   <footer class="site-footer" id="site-footer" data-component="footer">
     <div class="container">
-      <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING Co.,Ltd." class="footer-logo" />
+      <div class="footer-logo-row">
+        <img src="./assets/images/logo-piamo.png" alt="PIAMO LIFTING Co.,Ltd." class="footer-logo" />
+      </div>
+
       <div class="footer-main">
         <div class="footer-offices">
           <div class="office-item">
@@ -606,27 +1028,48 @@
               </p>
             </div>
           </div>
+
           <div class="office-item">
             <img src="./assets/images/flag-jp.png" alt="Japan" class="office-item__flag" />
             <div class="office-item__info">
-              <p>Arca Central 14F, 1-2-1, Kinshi Sumida-ku Tokyo 130-0013 Japan</p>
-              <p class="office-item__meta"><span><strong>Tel</strong> +81-3-6659-4224</span></p>
+              <p>Arca Central 14F,1-2-1,Kinshi Sumida-ku Tokyo 130-0013 Japan</p>
+              <p class="office-item__meta">
+                <span><strong>Tel</strong> +81-3-6659-4224</span>
+              </p>
             </div>
           </div>
         </div>
+
         <div class="footer-actions">
-          <a href="#product" class="footer-btn footer-btn--dark"><span>Shopping<br />Mall</span><span aria-hidden="true">&rarr;</span></a>
-          <a href="#contact" class="footer-btn footer-btn--dark"><span>AS Center</span><span aria-hidden="true">&rarr;</span></a>
-          <a href="#product" class="footer-btn footer-btn--red"><span>Management Device</span><span aria-hidden="true">&rarr;</span></a>
-          <a href="#product" class="footer-btn footer-btn--red"><span>Home Care Device</span><span aria-hidden="true">&rarr;</span></a>
+          <a href="#product" class="footer-btn footer-btn--dark">
+            <span>Shopping<br />Mall</span>
+            <span class="footer-btn__icon" aria-hidden="true">&#8594;</span>
+          </a>
+          <a href="#contact" class="footer-btn footer-btn--dark">
+            <span>AS Center</span>
+            <span class="footer-btn__icon" aria-hidden="true">&#8594;</span>
+          </a>
+          <a href="#product" class="footer-btn footer-btn--red">
+            <span>Management Device</span>
+            <span class="footer-btn__icon" aria-hidden="true">&#8594;</span>
+          </a>
+          <a href="#product" class="footer-btn footer-btn--red">
+            <span>Home Care Device</span>
+            <span class="footer-btn__icon" aria-hidden="true">&#8594;</span>
+          </a>
         </div>
       </div>
+
+      <hr class="footer-divider" />
+
       <div class="footer-bottom">
         <div class="footer-notice">
           <p class="footer-notice__title">Notice</p>
           <p class="footer-notice__text">
-            This website is intended for international export only. Please note that automatic Korean
-            translation by web browsers may not accurately reflect the original content.
+            This website is intended for international export only.<br />
+            Please note that automatic Korean translation by web browsers may not accurately reflect the original
+            content.<br />
+            Please do not refer to this Korean-translated information.
           </p>
         </div>
         <p class="footer-copy">COPYRIGHT &copy; 2025 PIAMO LIFTING. ALL RIGHTS RESERVED.</p>
@@ -635,8 +1078,101 @@
   </footer>
   <!-- END: [푸터 영역] -->
 
-  <!-- START: [스크립트 상대경로 로드 영역] -->
+  <!-- ========================================================================
+       [의사면허 및 바이어 인증 모달 영역]
+       - 백엔드 개발자 연동 포인트:
+         * 의사면허 인증: form#doctor-auth-form (./api/auth/verify-doctor)
+         * 바이어 인증: form#buyer-auth-form (./api/auth/verify-buyer)
+         * 인증 성공 콜백: window.PiamoAuth.setAuthenticated(payload)
+       ======================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="auth-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="auth-modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="auth-modal-title">Doctor License &amp; Buyer Verification</h2>
+          <p class="modal-subtitle">Verify your medical license or B2B buyer credentials to access clinical materials.</p>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-tabs" role="tablist" aria-label="Verification Type">
+        <button type="button" class="modal-tab is-active" role="tab" aria-selected="true" data-auth-tab="doctor">
+          Doctor License
+        </button>
+        <button type="button" class="modal-tab" role="tab" aria-selected="false" data-auth-tab="buyer">
+          Global Buyer
+        </button>
+      </div>
+
+      <form
+        id="doctor-auth-form"
+        class="modal-form"
+        method="post"
+        action=""
+        data-api-endpoint="./api/auth/verify-doctor"
+        data-auth-panel="doctor"
+        novalidate
+      >
+        <div class="field-group">
+          <label for="doc-license" class="field-label">Medical License No. *</label>
+          <input type="text" id="doc-license" name="license_number" class="field-input" placeholder="5~6 digits" required />
+        </div>
+        <div class="field-group">
+          <label for="doc-name" class="field-label">Full Name *</label>
+          <input type="text" id="doc-name" name="doctor_name" class="field-input" placeholder="Doctor Name" required />
+        </div>
+        <div class="field-group">
+          <label for="doc-hospital" class="field-label">Clinic / Hospital *</label>
+          <input type="text" id="doc-hospital" name="hospital_name" class="field-input" placeholder="Clinic Name" required />
+        </div>
+        <div class="field-group">
+          <label for="doc-file" class="field-label">License Copy (Optional)</label>
+          <input type="file" id="doc-file" name="license_file" class="field-input" accept=".jpg,.jpeg,.png,.pdf" />
+        </div>
+        <button type="submit" class="modal-submit-btn">Verify Doctor License</button>
+        <div class="form-feedback" data-auth-feedback="doctor" role="status" aria-live="polite" hidden></div>
+      </form>
+
+      <form
+        id="buyer-auth-form"
+        class="modal-form"
+        method="post"
+        action=""
+        data-api-endpoint="./api/auth/verify-buyer"
+        data-auth-panel="buyer"
+        hidden
+        novalidate
+      >
+        <div class="field-group">
+          <label for="buyer-company" class="field-label">Company Name *</label>
+          <input type="text" id="buyer-company" name="company_name" class="field-input" placeholder="Company Name" required />
+        </div>
+        <div class="field-group">
+          <label for="buyer-reg" class="field-label">Business Registration No. *</label>
+          <input type="text" id="buyer-reg" name="business_reg_no" class="field-input" placeholder="Registration Number" required />
+        </div>
+        <div class="field-group">
+          <label for="buyer-email" class="field-label">Corporate E-mail *</label>
+          <input type="email" id="buyer-email" name="buyer_email" class="field-input" placeholder="partner@company.com" required />
+        </div>
+        <div class="field-group">
+          <label for="buyer-file" class="field-label">Business Certificate (Optional)</label>
+          <input type="file" id="buyer-file" name="cert_file" class="field-input" accept=".jpg,.jpeg,.png,.pdf" />
+        </div>
+        <button type="submit" class="modal-submit-btn">Verify B2B Buyer</button>
+        <div class="form-feedback" data-auth-feedback="buyer" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- [스크립트 상대경로 로드 영역] -->
   <script src="./js/main.js" defer></script>
-  <!-- END: [스크립트 상대경로 로드 영역] -->
 </body>
 </html>
